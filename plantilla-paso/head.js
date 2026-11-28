@@ -6,7 +6,7 @@ const CTA_ST = END - 3.7;
 const RS = .72;                           // escala del render 3D (los textos van a resolución completa)
 const BRAND = 'Así funciona con Rai';
 const YT = new URLSearchParams(location.search).get('cta') === 'yt';
-const CTA = YT ? { big: '¡SUSCRÍBETE!', btn: 'SUSCRIBIRSE', col: '#ff2d3d', bw: 560 } : { big: '¡SÍGUEME!', btn: '+ SEGUIR', col: '#3d7bff', bw: 420 };
+const CTA = { big: '¡SÍGUEME!', btn: 'SEGUIR · SUSCRIBIRSE', col: '#ff2d3d', bw: 660 }; // un solo video para todas las redes (desde 2026-11-28)
 const MASCOT = new Image(); MASCOT.src = 'mascota.png'; await new Promise(r => { MASCOT.onload = r; MASCOT.onerror = r; });
 const TIM = await (await fetch('timing.json')).json();
 const WORDS = TIM.words, PH = TIM.phrases;

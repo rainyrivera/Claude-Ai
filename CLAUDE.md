@@ -13,5 +13,7 @@
 - Formato anterior (desde 2026-11-21) = **Estilo C "Escalada 3D"**,
   ver `.claude/skills/reel-3d-animado/estilo-escalada.md` y `referencias/estilo-escalada-balcon.mp4`.
   Estilo B (construcción en corte, `plantilla-construccion/`) solo si el usuario lo pide.
-  TODOS los videos llevan marca de agua "Así funciona con Rai" arriba a la derecha y cierre; entregar dos versiones:
-  ¡SÍGUEME! (Instagram/Facebook/TikTok) y ¡SUSCRÍBETE! (YouTube). Dar descripción para redes y para YouTube.
+  TODOS los videos llevan marca de agua "Así funciona con Rai" arriba a la derecha y cierre.
+- Desde 2026-11-28: entregar UN SOLO video por tema (cierre único ¡SÍGUEME! + botón "SEGUIR · SUSCRIBIRSE", vale para todas las redes;
+  enviar solo el `_9x16.mp4`). Descripciones (redes y YouTube: título, descripción, etiquetas) SIEMPRE en bloques de código
+  separados, listos para copiar con un clic.
