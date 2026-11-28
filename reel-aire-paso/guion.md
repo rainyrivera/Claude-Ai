@@ -1,0 +1,10 @@
+# El aire acondicionado no fabrica frío
+
+Estilo D (paso a paso por dentro). Voz: ElevenLabs (Will - Relaxed Optimist).
+
+## Guion
+Si pones el aire acondicionado a dieciocho grados, en unos minutos el cuarto está fresco. Pero el aire no fabrica frío. Lo que hace es sacar el calor de tu cuarto y botarlo afuera. Mira cómo, paso a paso. Todo funciona con un gas especial, el refrigerante, que da vueltas por unos tubos entre la unidad de adentro y la de afuera. No se gasta: da vueltas y vueltas. Paso uno: adentro, en la unidad de la pared, está el evaporador. Ahí el refrigerante llega muy frío. El ventilador chupa el aire caliente del cuarto y lo pasa por esos tubitos fríos. El refrigerante se traga el calor, y el aire sale fresco por la rejilla. Y de paso le saca la humedad: por eso el aire bota agua por una manguerita. Si esto te sirvió, suscríbete, que aquí te explico cómo funcionan las cosas. Paso dos: el refrigerante, ya caliente, viaja afuera, al compresor. El compresor es el corazón del aire. Aprieta el gas, y al apretarlo se pone todavía más caliente. Paso tres: ese gas bien caliente pasa por el condensador, la parrilla de la unidad de afuera. El ventilador grande le sopla, y el calor de tu cuarto se va a la calle. Por eso, detrás de la unidad de afuera sale aire caliente. Paso cuatro: el refrigerante pasa por una válvula estrechita, pierde presión de golpe y se enfría muchísimo. Y vuelve adentro a robar más calor. ¿Y los dieciocho grados? Eso lo controla el termostato. Cuando el cuarto llega a la temperatura que pusiste, el compresor baja o se apaga. En la mayoría de los aires, ponerlo más bajo no enfría más rápido: solo trabaja más tiempo y gasta más. Así que limpia los filtros, y deja que la unidad de afuera respire. Dime en los comentarios: ¿a cuántos grados pones tú el aire?
+
+## Fuentes
+- Remle — compresor, condensador y evaporador en el ciclo de refrigeración: https://remle.com/ga/blog/como-funciona-el-aire-acondicionado.html
+- Midea — partes del aire acondicionado: https://www.midea.com/co/blog/como-funciona-el-aire-acondicionado

@@ -1,0 +1,10 @@
+# Así calienta el microondas por dentro
+
+Estilo D (paso a paso por dentro). Voz: ElevenLabs (Will - Relaxed Optimist).
+
+## Guion
+Si pones un plato de comida en el microondas y aprietas el botón, en dos minutos está caliente. Pero el microondas no calienta el aire, ni el plato. Mira lo que pasa por dentro, paso a paso. Al apretar el botón, la corriente del enchufe llega a un transformador, que sube muchísimo el voltaje. Y ese voltaje alimenta la pieza más importante: el magnetrón. El magnetrón convierte la electricidad en ondas invisibles, parecidas a las de la radio, pero mucho más cortas. Vibran unas dos mil cuatrocientas cincuenta millones de veces por segundo. Esas ondas salen por un tubo, entran a la caja y empiezan a rebotar en las paredes de metal. Por eso la puerta tiene esa rejilla con huequitos: las ondas no caben por ahí y se quedan adentro. Si esto te está gustando, suscríbete, que aquí te explico cómo funcionan las cosas. Ahora viene lo bueno. Cuando las ondas atraviesan la comida, mueven las moléculas de agua, de grasa y de azúcar. Las hacen girar de un lado a otro, millones de veces por segundo. Y ese movimiento produce calor. O sea, la comida se calienta desde sus propias moléculas. ¿Y el plato que gira? Las ondas no se reparten igual en toda la caja. Hay puntos donde calientan más y puntos donde casi no llegan. El plato gira para que toda la comida pase por los puntos calientes. ¿Y por qué no se mete metal? Porque el metal refleja las ondas, y en las puntas y los bordes pueden saltar chispas. Y cuando bajas la potencia, el magnetrón no calienta más suave: se prende y se apaga a ratos. Así que la próxima vez, revuelve la comida a la mitad, para que se caliente pareja. Dime en los comentarios: ¿qué es lo más raro que has calentado en el microondas?
+
+## Fuentes
+- USDA FSIS — magnetrón a ~2450 MHz; a baja potencia se apaga y enciende: https://www.fsis.usda.gov/es/node/6046
+- Olhar Digital — moléculas de agua giran miles de millones de veces por segundo: https://olhardigital.com.br/2025/12/01/reviews/por-que-o-prato-do-micro-ondas-gira/
