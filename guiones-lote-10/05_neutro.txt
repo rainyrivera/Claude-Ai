@@ -1,0 +1,19 @@
+Si pones el carro en neutro en una bajada para ahorrar gasolina, te tengo una mala noticia: en los carros modernos, gastas más. Y encima es peligroso. Mira lo que pasa dentro del motor, paso a paso.
+
+Paso uno: los carros de antes tenían carburador, que dejaba pasar gasolina casi siempre. Ahí sí tenía algo de lógica bajar en neutro.
+
+Paso dos: los carros de ahora tienen inyección electrónica. Hay una computadita, la ECU, que decide cuánta gasolina mandar a los inyectores, muchas veces por segundo.
+
+Paso tres: imagínate que vas bajando con una marcha puesta y sueltas el acelerador. Las ruedas siguen moviendo el motor a través de la caja. La computadora se da cuenta de que el motor gira solo, sin necesitar gasolina. ¿Y qué hace? Corta la inyección. En ese momento tu carro puede estar gastando prácticamente cero.
+
+Si esto te está sirviendo, suscríbete, que aquí te enseño los secretos de tu carro.
+
+Paso cuatro: ahora haz lo contrario. Pones neutro. Las ruedas ya no están unidas al motor. El motor se queda solo, y para no apagarse necesita girar en mínimo, en ralentí. ¿Y quién le da fuerza para girar? La gasolina. Así que la computadora vuelve a mandar combustible durante toda la bajada.
+
+Paso cinco: y hay algo más importante que la gasolina: el freno de motor. Con la marcha puesta, el motor frena el carro solito. En neutro, pierdes eso. Entonces tienes que frenar todo el tiempo con el pedal.
+
+Paso seis: los frenos funcionan apretando unas pastillas contra los discos. Eso produce calor. En una bajada larga en neutro, los frenos se calientan muchísimo, se gastan más rápido, y pueden perder fuerza justo cuando más los necesitas. Ese olor a quemado al final de una bajada es eso.
+
+¿Entonces qué haces? En una bajada, deja la marcha puesta y suelta el acelerador. Si la bajada es fuerte, pon una marcha más baja para que el motor te ayude a frenar. Usa el freno a ratos, no pisado todo el tiempo. Y el neutro, déjalo para cuando estás parado.
+
+Dime en los comentarios: ¿tú bajabas en neutro? Sé sincero.

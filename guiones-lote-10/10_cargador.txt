@@ -1,0 +1,19 @@
+Si pones a cargar tu celular con ese cargador baratito que compraste en la calle, por fuera se ve igual al original. Pero por dentro, puede faltarle justo lo que te protege. Mira lo que pasa adentro, paso a paso.
+
+Paso uno: el enchufe de la pared tiene mucha fuerza. Muchísima más de la que aguanta tu celular. El cargador tiene que bajar esa fuerza y convertir la corriente en la que acepta la batería.
+
+Paso dos: un cargador bueno hace eso con varias piezas: un transformador, que baja el voltaje, y separa por dentro la parte de alto voltaje de la parte que llega a tu mano, con una buena distancia y un buen aislamiento.
+
+Paso tres: además trae protecciones. Un circuito que corta si hay mucha corriente, otro si se calienta demasiado, y otro si hay un cortocircuito. Son piezas pequeñitas, pero son las que evitan los accidentes.
+
+Si esto te está sirviendo, suscríbete, que aquí te explico cómo funcionan las cosas.
+
+Paso cuatro: ahora, el cargador falso. Para venderlo barato, le quitan piezas. Componentes más pequeños, menos aislamiento, y a veces, sin protecciones. Por eso muchos pesan menos: por dentro están casi vacíos.
+
+Paso cinco: ¿y qué pasa? El voltaje no sale estable. Llegan subidas y bajadas a tu celular. La batería se calienta más, se desgasta más rápido, y el puerto de carga puede dañarse.
+
+Paso seis: lo más grave: si la parte de alto voltaje está muy cerca de la parte de bajo voltaje, sin buen aislamiento, la corriente puede pasar al cable. Ahí hay riesgo de descarga eléctrica, o de que el cargador se recaliente, se derrita y empiece un incendio. Pruebas en cargadores falsos han encontrado que la gran mayoría fallan las pruebas de seguridad.
+
+¿Entonces qué haces? Usa el cargador original o uno de una marca reconocida, con sus sellos de certificación. Desconfía si es mucho más liviano, si está mal impreso o si cuesta demasiado poco. Si un cargador se calienta mucho, huele a quemado o hace ruido, bótalo. Y no cargues el celular debajo de la almohada ni encima de la cama.
+
+Dime en los comentarios: ¿tú usas el cargador original o uno de la calle?
