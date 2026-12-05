@@ -17,3 +17,6 @@
 - Desde 2026-11-28: entregar UN SOLO video por tema (cierre único ¡SÍGUEME! + botón "SEGUIR · SUSCRIBIRSE", vale para todas las redes;
   enviar solo el `_9x16.mp4`). Descripciones (redes y YouTube: título, descripción, etiquetas) SIEMPRE en bloques de código
   separados, listos para copiar con un clic.
+- Desde 2026-12-05: personaje fijo = **Rai Técnico** (`personaje-rai/personaje.js`, `makeRai(THREE,{traje:'mecanico'})`, imagen `rai_opcion3_mecanico.png`):
+  mono naranja reflectivo, gorra gris al revés, cinturón de herramientas, llave gigante. Sale en todos los videos (inicio, momentos clave y cierre).
+  Referencia de estructura: `referencias/analisis-casa-perro.md` (escalada "Si pones… ya tienes…" → problemas y arreglos → "Felicidades, aprendiste a…").
