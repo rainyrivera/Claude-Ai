@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+import * as THREE from 'three'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'; import { makeRai } from './personaje.js';
+const q = new URLSearchParams(location.search), traje = q.get('t') || 'ingeniero', W = 1080, H = 1350;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; r.toneMapping = THREE.ACESFilmicToneMapping; r.outputColorSpace = THREE.SRGBColorSpace; document.body.appendChild(r.domElement);
+const s = new THREE.Scene(); const bg = document.createElement('canvas'); bg.width = 4; bg.height = 256; const x = bg.getContext('2d'); const gr = x.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, traje === 'ingeniero' ? '#4aa3ff' : '#7fe0c4'); gr.addColorStop(1, traje === 'ingeniero' ? '#1f5fd0' : '#2a8f8a'); x.fillStyle = gr; x.fillRect(0, 0, 4, 256); const bt = new THREE.CanvasTexture(bg); bt.colorSpace = THREE.SRGBColorSpace; s.background = bt;
+const pm = new THREE.PMREMGenerator(r); s.environment = pm.fromScene(new RoomEnvironment(), .04).texture; s.environmentIntensity = .5;
+s.add(new THREE.HemisphereLight(0xffffff, 0x8899aa, 1.1)); const d = new THREE.DirectionalLight(0xffffff, 2.2); d.position.set(3, 6, 5); d.castShadow = true; d.shadow.mapSize.set(2048, 2048); d.shadow.radius = 6; s.add(d);
+const fl = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.3, .2, 64), new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: .8 })); fl.position.y = -.1; fl.receiveShadow = true; s.add(fl);
+const c = makeRai(THREE, { traje }); s.add(c); c.rotation.y = -.25; c.userData.setPose({ brazoD: 2.5, brazoI: -.35, cabeza: .06 }); c.userData.setCara('feliz');
+const cam = new THREE.PerspectiveCamera(30, W / H, .1, 100); cam.position.set(1.2, 2.3, 8.4); cam.lookAt(0, 1.55, 0);
+r.render(s, cam); window.READY = true;
+</script></body></html>
