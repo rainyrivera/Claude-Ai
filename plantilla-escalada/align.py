@@ -40,6 +40,8 @@ if len(speech)!=len(PH):
         parts=_re.findall(r'[^,.…:?!]+[,.…:?!]*\s*',ph)
         CL+= [x.strip() for x in parts if x.strip()]
     def sy(t): return sum(syl(w) for w in t.split())
+    while len(speech)>len(CL):
+        g=min(range(len(speech)-1),key=lambda i:speech[i+1][0]-speech[i][1]); speech[g:g+2]=[(speech[g][0],speech[g+1][1])]
     cs=[sy(c) for c in CL]; D=[b-a for a,b in speech]; rate=sum(D)/sum(cs)
     n,m=len(CL),len(speech); INF=1e18
     best=[[INF]*(m+1) for _ in range(n+1)]; bk=[[0]*(m+1) for _ in range(n+1)]; best[0][0]=0
