@@ -20,3 +20,6 @@
 - Desde 2026-12-05: personaje fijo = **Rai Técnico** (`personaje-rai/personaje.js`, `makeRai(THREE,{traje:'mecanico'})`, imagen `rai_opcion3_mecanico.png`):
   mono naranja reflectivo, gorra gris al revés, cinturón de herramientas, llave gigante. Sale en todos los videos (inicio, momentos clave y cierre).
   Referencia de estructura: `referencias/analisis-casa-perro.md` (escalada "Si pones… ya tienes…" → problemas y arreglos → "Felicidades, aprendiste a…").
+- Desde 2026-12-05 (pedido de Rainy): los guiones NO dicen "Paso uno, paso dos…". Estructura de la referencia de la casa para perro (2 M de vistas):
+  "Si pones X, ya tienes Y." → "Pero…" (falta algo, se ve el problema) → "Entonces…" (arreglo) → "Pero…" → "Entonces…" … → "Felicidades, aprendiste a…" + pregunta.
+  En pantalla no usar el chip "PASO N"; cada "Pero" es un problema nuevo y cada "Entonces" un arreglo que se construye.
