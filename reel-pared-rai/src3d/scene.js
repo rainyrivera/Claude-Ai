@@ -6,12 +6,12 @@ const KW = { bloques: T('bloques'), pared: T('pared'), pero1: T('pero'), tierra:
 // ---------- terreno en corte ----------
 const GND = add(box(40, .2, 14, 0x8fcf6a)); GND.position.set(0, -.1, -9);
 ground.position.y = -3.3; const GNDF = add(box(40, .2, 10, 0x8fcf6a)); GNDF.position.set(0, -3.2, 7);
-const SOIL = add(box(40, 3, 4, lp(0x8a5a32, { roughness: 1 }))); SOIL.position.set(0, -1.6, 0);
+const SOILM = lp(0x8a5a32, { roughness: 1, transparent: true, opacity: 1 }); const SOIL = add(box(40, 3, 4, SOILM)); SOIL.position.set(0, -1.6, 0);
 const SOILC = add(box(40, 3, .05, lp(0x6b4425))); SOILC.position.set(0, -1.6, 2.02);
 const SUN = add(sph(1.3, new THREE.MeshBasicMaterial({ color: 0xffd04a }))); SUN.position.set(9, 15, -10);
 tree(-11, -6, 1.3); tree(12, -7, 1.1);
 // cimiento
-const FOOT = add(new THREE.Group()); { const c = box(10, .8, 1.4, lp(0xa9aaa6, { roughness: .9 })); c.position.y = -.4; FOOT.add(c); for (const z of [-.4, .4]) for (const y of [-.6, -.2]) { const r = cyl(.04, .04, 10, lp(0x8a3a1a, { metalness: .5 }), 6); r.rotation.z = Math.PI / 2; r.position.set(0, y, z); FOOT.add(r); } }
+const FOOT = add(new THREE.Group()); { const c = box(10, .8, 1.4, lp(0x7d7f86, { roughness: .9, transparent: true, opacity: .8 })); c.position.y = -.4; FOOT.add(c); for (const z of [-.4, .4]) for (const y of [-.6, -.2]) { const r = cyl(.04, .04, 10, lp(0x8a3a1a, { metalness: .5 }), 6); r.rotation.z = Math.PI / 2; r.position.set(0, y, z); FOOT.add(r); } }
 const TRENCH = add(box(10.4, .9, 1.8, lp(0x3a2414))); TRENCH.position.set(0, -.44, 0);
 // pared de bloques
 const NB = 8, NR = 6, BW = 1, BHh = .5, BD = .5;
@@ -37,7 +37,8 @@ const RAI = add(makeRai(THREE, { traje: 'mecanico' })); RAI.scale.setScalar(1.6)
 const GEN = [0, 1.6, 0];
 SHOTS = [
   [0, KW.pero1 - .3, [4, 4, 15], [3.4, 3.6, 13.5], [1.6, 1.6, 0], [1.6, 1.6, 0]],
-  [KW.pero1 - .3, KW.pero2 - .3, [4, 1.2, 11], [3, 1, 10], [0, 0, 0], [0, -.3, 0]],
+  [KW.pero1 - .3, KW.cimiento - .3, [4, 1.2, 11], [3, 1, 10], [0, 0, 0], [0, -.3, 0]],
+  [KW.cimiento - .3, KW.pero2 - .3, [3.5, .2, 7.5], [2.8, -.1, 6.6], [0, -.4, 0], [-.5, -.4, 0]],
   [KW.pero2 - .3, KW.pero3 - .3, [2, 2.4, 5], [1.6, 2.2, 4.4], [0, 1.2, 0], [0, 1.2, 0]],
   [KW.pero3 - .3, KW.pero4 - .3, [6, 4.5, 12], [5, 4.2, 11], GEN, GEN],
   [KW.pero4 - .3, KW.pero6 - .3, [0, 7, 13], [-1, 6.4, 12], GEN, [0, 2, 0]],
@@ -47,7 +48,7 @@ SHOTS = [
 ];
 SHAKE = [[KW.temblor - .2, KW.ent3 - .3, .09]];
 function animWorld(t) {
-  sunAt(0, 0, 0, 18);
+  sunAt(0, 0, 0, 18); const xs = inn(t, KW.cimiento - .3, KW.pero2 - .3); SOILM.opacity = xs ? .35 : 1; SOILM.depthWrite = !xs; SOILC.visible = !xs;
   // aparición de bloques
   BLK.forEach(b => { const st = .3 + b.userData.i * .045; const s = t < KW.pared + .5 ? eback(P(t, st, .3)) : 1; b.scale.setScalar(Math.max(.001, s)); let x = b.userData.x, y = b.userData.y, z = 0, rx = 0;
     // la pared se dobla en el medio

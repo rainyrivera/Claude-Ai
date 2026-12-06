@@ -1,7 +1,7 @@
-// Reel 9:16 3D — Estilo C "Escalada 3D" (ref. referencias/estilo-escalada-balcon.mp4) — x
+// Reel 9:16 3D — Estilo C "Escalada 3D" (ref. referencias/estilo-escalada-balcon.mp4) — Así funciona con Rai
 import * as THREE from 'three';
 
-const W = 1080, H = 1920, END = 90.27;   // END = última palabra + ~4,2 s (cierre 3,7 s)
+const W = 1080, H = 1920, END = 77.74;   // END = última palabra + ~4,2 s (cierre 3,7 s)
 const CTA_ST = END - 3.7;
 const RS = .72;                           // escala del render 3D (los textos van a resolución completa)
 const BRAND = 'Así funciona con Rai';
@@ -220,10 +220,11 @@ SHOTS = [
   [0, KW.pero1 - .3, [8, 6, 16], [6.5, 5.5, 14], [2, 2.6, -3], [2.4, 2.4, -3]],
   [KW.pero1 - .3, KW.afuera - .3, [6, 6, 11], [4, 5.5, 10], [0, 2.8, -3], [-2, 2.8, -3]],
   [KW.afuera - .3, KW.pero2 - .3, [4, 6, 20], [6, 5, 17], [6, 1.5, 3], [8, 1, 6]],
-  [KW.pero2 - .3, KW.electricista - .3, [10, 8, 18], [12, 9, 16], [6, 4, -3], [12, 6, -5]],
+  [KW.pero2 - .3, KW.retro - .3, [2, 5, 12], [3, 4.4, 10.5], [5, 1.2, 2], [4, 1.1, 1]],
+  [KW.retro - .3, KW.electricista - .3, [10, 8, 18], [12, 9, 16], [6, 4, -3], [12, 6, -5]],
   [KW.electricista - .3, KW.pero3 - .3, [6, 4, 6], [5, 3.8, 5], [1.2, 2, -1.5], [1.2, 2.2, -1.2]],
   [KW.pero3 - .3, KW.pero4 - .3, [5, 4.6, 17], [6, 4.4, 16], [7, 1.2, 5.5], [7.6, 1.2, 5.5]],
-  [KW.pero4 - .3, KW.felic - .3, [12, 4.5, 15], [11.5, 4, 13.5], [9, 1.2, 5.5], [10.5, 1, 5.2]],
+  [KW.pero4 - .3, KW.felic - .3, [5, 4.5, 14], [5.6, 4, 12.5], [8.2, 1.4, 6], [8.6, 1.2, 6]],
   [KW.felic - .3, END, [11, 5, 19], [12, 6, 22], [9, 2.4, 6], [9, 2.4, 6]]
 ];
 SHAKE = [[KW.ahoga - .1, KW.ahoga + .6, .03]];

@@ -1,7 +1,7 @@
-// Reel 9:16 3D — Estilo C "Escalada 3D" (ref. referencias/estilo-escalada-balcon.mp4) — x
+// Reel 9:16 3D — Estilo C "Escalada 3D" (ref. referencias/estilo-escalada-balcon.mp4) — Así funciona con Rai
 import * as THREE from 'three';
 
-const W = 1080, H = 1920, END = 103.27;   // END = última palabra + ~4,2 s (cierre 3,7 s)
+const W = 1080, H = 1920, END = 89.42;   // END = última palabra + ~4,2 s (cierre 3,7 s)
 const CTA_ST = END - 3.7;
 const RS = .72;                           // escala del render 3D (los textos van a resolución completa)
 const BRAND = 'Así funciona con Rai';
@@ -272,12 +272,12 @@ function animWorld(t) {
   // Rai
   const talk = Math.floor(t * 7) % 2; RAI.userData.setCara(t < KW.pero1 ? 'feliz' : talk ? 'explica' : 'feliz'); RAI.userData.parpadeo(t);
   const onRoof = t < KW.pero1 - .3 || (t > KW.ent1 - .3 && t < KW.pero5 - .3);
-  const mid = t > KW.pero2 - .3 && t < KW.pero4 - .3; RAI.position.set(t > KW.felic - .3 ? 6.5 : onRoof ? (mid ? -.6 : -5.6) : 7, onRoof ? RTOP : 0, onRoof ? (mid ? -2.4 : 2.2) : 3); RAI.rotation.y = onRoof && mid ? .5 : .4;
+  const mid = t > KW.pero2 - .3 && t < KW.pero4 - .3; RAI.position.set(t > KW.felic - .3 ? 2.6 : onRoof ? (mid ? -.6 : -5.6) : 7, onRoof ? RTOP : 0, onRoof ? (mid ? -2.4 : 2.2) : t > KW.felic - .3 ? 5.5 : 3); RAI.rotation.y = onRoof && mid ? .5 : .4;
   const cel = t > KW.felic - .3; RAI.userData.setPose(cel ? { brazoD: 2.6 + Math.sin(t * 8) * .2, brazoI: -2.6 - Math.sin(t * 8) * .2 } : t < KW.pero1 ? { brazoD: 2.3, brazoI: -.3 } : { brazoD: 1.3 + Math.sin(t * 2) * .15, brazoI: -.25, cabeza: Math.sin(t * 1.3) * .08 });
 }
 function overlay2d(t) {
   label(t, KW.manguera - .2, KW.pero1 - .3, ['AGUA CALIENTE', 'GRATIS'], 540, 1100, 88);
-  label(t, KW.pero1 - .2, KW.siete - .3, ['2:00 PM', '¡HIRVIENDO!'], 540, 1100, 96); label(t, KW.siete - .3, KW.ent1 - .3, ['7:00 PM', 'FRÍA'], 540, 1100, 104);
+  label(t, KW.pero1 - .2, KW.siete - .3, ['2:00 PM', '¡MUY CALIENTE!'], 540, 1100, 96); label(t, KW.siete - .3, KW.ent1 - .3, ['7:00 PM', 'FRÍA'], 540, 1100, 104);
   label(t, KW.guardar - .3, KW.pero2 - .3, ['UN TANQUE'], 540, 1100, 104);
   label(t, KW.ratito - .5, KW.forras - .3, ['PIERDE', 'EL CALOR'], 540, 1100, 104); label(t, KW.forras - .2, KW.pero3 - .3, ['TANQUE', 'AISLADO'], 540, 1100, 104);
   label(t, KW.arriba - .3, KW.pesa - .3, ['TANQUE', 'MÁS ARRIBA'], 540, 1100, 104); label(t, KW.pesa - .3, KW.pero4 - .3, ['TERMOSIFÓN'], 540, 1100, 100);

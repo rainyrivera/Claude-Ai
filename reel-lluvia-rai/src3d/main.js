@@ -1,7 +1,7 @@
-// Reel 9:16 3D — Estilo C "Escalada 3D" (ref. referencias/estilo-escalada-balcon.mp4) — x
+// Reel 9:16 3D — Estilo C "Escalada 3D" (ref. referencias/estilo-escalada-balcon.mp4) — Así funciona con Rai
 import * as THREE from 'three';
 
-const W = 1080, H = 1920, END = 95.63;   // END = última palabra + ~4,2 s (cierre 3,7 s)
+const W = 1080, H = 1920, END = 89.46;   // END = última palabra + ~4,2 s (cierre 3,7 s)
 const CTA_ST = END - 3.7;
 const RS = .72;                           // escala del render 3D (los textos van a resolución completa)
 const BRAND = 'Así funciona con Rai';
@@ -265,7 +265,7 @@ function animWorld(t) {
   const uses = t > KW.pero5 - .3; [TOIL, BUCK, PLANTS].forEach((o, i) => { o.visible = uses && t > KW.inodoro - .3 + i * .6; }); GLASS.visible = uses; GLASS.rotation.z = t > KW.tomar - .3 && t < KW.inodoro ? .2 : 0;
   // Rai
   const talk = Math.floor(t * 7) % 2; RAI.userData.setCara(t < KW.pero1 ? 'feliz' : talk ? 'explica' : 'feliz'); RAI.userData.parpadeo(t);
-  RAI.position.set(t > KW.felic - .3 ? 1.5 : t > KW.pero5 - .3 && t < KW.detalle - .3 ? -5.4 : t > KW.detalle - .3 ? 4.2 : 11.2, 0, t > KW.felic - .3 ? 3 : t > KW.detalle - .3 ? 2 : 3.6); RAI.rotation.y = RAI.position.x > 5 ? -.6 : .4;
+  RAI.position.set(t > KW.felic - .3 ? 1.5 : t > KW.pero5 - .3 && t < KW.detalle - .3 ? -5.4 : t > KW.detalle - .3 ? 4.2 : t < KW.pero1 - .3 ? 9.6 : 11.2, 0, t > KW.felic - .3 ? 3 : t > KW.detalle - .3 ? 2 : 3.6); RAI.rotation.y = RAI.position.x > 5 ? -.6 : .4;
   const cel = t > KW.felic - .3; RAI.userData.setPose(cel ? { brazoD: 2.6 + Math.sin(t * 8) * .2, brazoI: -2.6 - Math.sin(t * 8) * .2 } : t < KW.pero1 ? { brazoD: 2.3, brazoI: -.3 } : { brazoD: 1.3 + Math.sin(t * 2) * .15, brazoI: -.25, cabeza: Math.sin(t * 1.3) * .08 });
 }
 function overlay2d(t) {

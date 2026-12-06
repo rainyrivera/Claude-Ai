@@ -1,7 +1,7 @@
-// Reel 9:16 3D — Estilo C "Escalada 3D" (ref. referencias/estilo-escalada-balcon.mp4) — x
+// Reel 9:16 3D — Estilo C "Escalada 3D" (ref. referencias/estilo-escalada-balcon.mp4) — Así funciona con Rai
 import * as THREE from 'three';
 
-const W = 1080, H = 1920, END = 83.87;   // END = última palabra + ~4,2 s (cierre 3,7 s)
+const W = 1080, H = 1920, END = 81.41;   // END = última palabra + ~4,2 s (cierre 3,7 s)
 const CTA_ST = END - 3.7;
 const RS = .72;                           // escala del render 3D (los textos van a resolución completa)
 const BRAND = 'Así funciona con Rai';
