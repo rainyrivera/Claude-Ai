@@ -23,3 +23,4 @@
 - Desde 2026-12-05 (pedido de Rainy): los guiones NO dicen "Paso uno, paso dos…". Estructura de la referencia de la casa para perro (2 M de vistas):
   "Si pones X, ya tienes Y." → "Pero…" (falta algo, se ve el problema) → "Entonces…" (arreglo) → "Pero…" → "Entonces…" … → "Felicidades, aprendiste a…" + pregunta.
   En pantalla no usar el chip "PASO N"; cada "Pero" es un problema nuevo y cada "Entonces" un arreglo que se construye.
+- Desde 2026-12-06: el dominio `elevenlabsusercontent.com` ya está permitido → generar audio en ElevenLabs y bajarlo con curl (preview_url de creative_get_generations), sin pedirle los mp3 a Rainy. Alinear con `align2.py 1.0` (por palabras), no con `align.py`.
