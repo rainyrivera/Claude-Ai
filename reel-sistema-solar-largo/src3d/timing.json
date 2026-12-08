@@ -1,0 +1,7167 @@
+{
+ "dur": 477.389,
+ "phrases": [
+  {
+   "t": "Si pones un panel solar en el techo, ya tienes luz gratis…",
+   "s": 0.04,
+   "e": 3.21,
+   "micro": 1
+  },
+  {
+   "t": "¿verdad?",
+   "s": 3.81,
+   "e": 4.18,
+   "micro": 0
+  },
+  {
+   "t": "Pues no.",
+   "s": 5.2,
+   "e": 5.67,
+   "micro": 0
+  },
+  {
+   "t": "Así como está,",
+   "s": 6.55,
+   "e": 7.38,
+   "micro": 0
+  },
+  {
+   "t": "ese panel no te prende ni un bombillo.",
+   "s": 7.69,
+   "e": 9.85,
+   "micro": 0
+  },
+  {
+   "t": "Y si lo conectas mal,",
+   "s": 10.63,
+   "e": 11.8,
+   "micro": 0
+  },
+  {
+   "t": "puedes quemar el inversor…",
+   "s": 12.24,
+   "e": 13.5,
+   "micro": 0
+  },
+  {
+   "t": "o la casa.",
+   "s": 14.17,
+   "e": 14.8,
+   "micro": 0
+  },
+  {
+   "t": "Hoy",
+   "s": 15.87,
+   "e": 16.08,
+   "micro": 0
+  },
+  {
+   "t": "vamos a armar un sistema solar completo,",
+   "s": 16.34,
+   "e": 18.57,
+   "micro": 0
+  },
+  {
+   "t": "desde cero,",
+   "s": 18.94,
+   "e": 19.64,
+   "micro": 0
+  },
+  {
+   "t": "y cada vez que creas que ya está listo…",
+   "s": 20.09,
+   "e": 22.21,
+   "micro": 0
+  },
+  {
+   "t": "te voy a enseñar lo que le falta.",
+   "s": 23.31,
+   "e": 24.73,
+   "micro": 0
+  },
+  {
+   "t": "Quédate hasta el final,",
+   "s": 25.38,
+   "e": 26.61,
+   "micro": 0
+  },
+  {
+   "t": "porque al final vas a saber exactamente cuántos paneles necesita tu casa.",
+   "s": 27.02,
+   "e": 30.93,
+   "micro": 1
+  },
+  {
+   "t": "Si pones un panel en el techo, ya tienes electricidad.",
+   "s": 31.56,
+   "e": 34.52,
+   "micro": 1
+  },
+  {
+   "t": "Pero esa electricidad sale en corriente directa,",
+   "s": 35.38,
+   "e": 37.87,
+   "micro": 0
+  },
+  {
+   "t": "y tu nevera, tu televisor y tus abanicos funcionan con corriente alterna.",
+   "s": 38.18,
+   "e": 42.4,
+   "micro": 1
+  },
+  {
+   "t": "Si la conectas directo, no funciona nada.",
+   "s": 43.29,
+   "e": 45.57,
+   "micro": 1
+  },
+  {
+   "t": "Entonces pones un inversor.",
+   "s": 46.32,
+   "e": 47.71,
+   "micro": 1
+  },
+  {
+   "t": "El inversor agarra la corriente del panel y la convierte en la corriente que usa tu casa.",
+   "s": 48.49,
+   "e": 53.11,
+   "micro": 0
+  },
+  {
+   "t": "Eso es lo que hace un inversor.",
+   "s": 53.91,
+   "e": 55.44,
+   "micro": 0
+  },
+  {
+   "t": "¿Y cómo sale electricidad de un vidrio en el techo?",
+   "s": 56.43,
+   "e": 59.01,
+   "micro": 0
+  },
+  {
+   "t": "Mira por dentro.",
+   "s": 59.75,
+   "e": 60.53,
+   "micro": 0
+  },
+  {
+   "t": "El panel está hecho de muchas celdas de silicio.",
+   "s": 61.48,
+   "e": 63.98,
+   "micro": 0
+  },
+  {
+   "t": "Cuando la luz del sol les pega,",
+   "s": 64.73,
+   "e": 66.35,
+   "micro": 0
+  },
+  {
+   "t": "empuja los electrones dentro de la celda,",
+   "s": 66.68,
+   "e": 68.82,
+   "micro": 0
+  },
+  {
+   "t": "y esos electrones se mueven por los cables.",
+   "s": 69.19,
+   "e": 71.32,
+   "micro": 0
+  },
+  {
+   "t": "Ese movimiento es la corriente.",
+   "s": 71.95,
+   "e": 73.61,
+   "micro": 0
+  },
+  {
+   "t": "Sin sol,",
+   "s": 74.45,
+   "e": 75.04,
+   "micro": 0
+  },
+  {
+   "t": "no hay empujón…",
+   "s": 75.62,
+   "e": 76.58,
+   "micro": 0
+  },
+  {
+   "t": "y no hay corriente.",
+   "s": 77.08,
+   "e": 78.23,
+   "micro": 0
+  },
+  {
+   "t": "Pero compraste el inversor más barato que encontraste,",
+   "s": 79.07,
+   "e": 81.79,
+   "micro": 1
+  },
+  {
+   "t": "y es más pequeño que lo que dan tus paneles.",
+   "s": 82.34,
+   "e": 84.46,
+   "micro": 0
+  },
+  {
+   "t": "Se calienta,",
+   "s": 85.08,
+   "e": 85.83,
+   "micro": 0
+  },
+  {
+   "t": "se sobrecarga y dura muy poco.",
+   "s": 86.22,
+   "e": 88.45,
+   "micro": 1
+  },
+  {
+   "t": "Entonces escoges un inversor del tamaño correcto para la potencia de tus paneles,",
+   "s": 89.11,
+   "e": 93.52,
+   "micro": 0
+  },
+  {
+   "t": "y para lo que vas a prender al mismo tiempo.",
+   "s": 94.14,
+   "e": 96.28,
+   "micro": 0
+  },
+  {
+   "t": "Y lo pones en un lugar fresco, con aire alrededor,",
+   "s": 97.07,
+   "e": 99.93,
+   "micro": 1
+  },
+  {
+   "t": "no encerrado en un cuarto caliente al lado de la estufa.",
+   "s": 100.37,
+   "e": 103.28,
+   "micro": 1
+  },
+  {
+   "t": "El inversor trabaja duro todo el día,",
+   "s": 104.04,
+   "e": 106.3,
+   "micro": 0
+  },
+  {
+   "t": "y si no respira, se calienta y se apaga para protegerse.",
+   "s": 106.78,
+   "e": 110.19,
+   "micro": 1
+  },
+  {
+   "t": "Pero llegan las siete de la noche.",
+   "s": 111.07,
+   "e": 112.86,
+   "micro": 0
+  },
+  {
+   "t": "Se va el sol…",
+   "s": 113.37,
+   "e": 114.36,
+   "micro": 0
+  },
+  {
+   "t": "y se va tu luz.",
+   "s": 114.89,
+   "e": 116.05,
+   "micro": 0
+  },
+  {
+   "t": "Justo cuando más la necesitas.",
+   "s": 116.84,
+   "e": 118.8,
+   "micro": 0
+  },
+  {
+   "t": "Entonces le pones baterías.",
+   "s": 119.85,
+   "e": 121.44,
+   "micro": 0
+  },
+  {
+   "t": "De día, lo que sobra del sol se guarda en las baterías,",
+   "s": 122.02,
+   "e": 125.09,
+   "micro": 1
+  },
+  {
+   "t": "y de noche la casa sigue prendida.",
+   "s": 125.54,
+   "e": 127.42,
+   "micro": 0
+  },
+  {
+   "t": "Y aquí ojo con el tipo de batería.",
+   "s": 128.24,
+   "e": 130.22,
+   "micro": 0
+  },
+  {
+   "t": "Las de plomo, las de toda la vida, son más baratas,",
+   "s": 130.97,
+   "e": 134.17,
+   "micro": 2
+  },
+  {
+   "t": "pero duran menos si las descargas mucho.",
+   "s": 134.72,
+   "e": 136.64,
+   "micro": 0
+  },
+  {
+   "t": "Las de litio cuestan más,",
+   "s": 137.53,
+   "e": 138.76,
+   "micro": 0
+  },
+  {
+   "t": "pero aguantan muchos más ciclos de carga y descarga.",
+   "s": 139.14,
+   "e": 141.87,
+   "micro": 0
+  },
+  {
+   "t": "Lo barato, aquí,",
+   "s": 142.67,
+   "e": 143.74,
+   "micro": 1
+  },
+  {
+   "t": "muchas veces sale caro.",
+   "s": 144.19,
+   "e": 145.45,
+   "micro": 0
+  },
+  {
+   "t": "Pero las baterías no se cargan completas,",
+   "s": 146.43,
+   "e": 148.56,
+   "micro": 0
+  },
+  {
+   "t": "o el sistema se apaga solo.",
+   "s": 149.0,
+   "e": 150.56,
+   "micro": 0
+  },
+  {
+   "t": "¿Por qué?",
+   "s": 151.28,
+   "e": 151.61,
+   "micro": 0
+  },
+  {
+   "t": "Porque el inversor estaba configurado para otro tipo de batería.",
+   "s": 152.28,
+   "e": 155.6,
+   "micro": 0
+  },
+  {
+   "t": "Entonces revisas que el inversor tenga el perfil correcto de tu batería.",
+   "s": 156.45,
+   "e": 160.25,
+   "micro": 0
+  },
+  {
+   "t": "Si es de litio,",
+   "s": 161.1,
+   "e": 161.96,
+   "micro": 0
+  },
+  {
+   "t": "se configura como litio.",
+   "s": 162.24,
+   "e": 163.68,
+   "micro": 0
+  },
+  {
+   "t": "Si no,",
+   "s": 164.27,
+   "e": 164.68,
+   "micro": 0
+  },
+  {
+   "t": "la batería sufre y dura menos.",
+   "s": 165.2,
+   "e": 166.9,
+   "micro": 0
+  },
+  {
+   "t": "Pero ahora conectas todo de una vez, sin orden…",
+   "s": 167.73,
+   "e": 170.77,
+   "micro": 2
+  },
+  {
+   "t": "y el inversor no arranca,",
+   "s": 171.24,
+   "e": 172.66,
+   "micro": 0
+  },
+  {
+   "t": "o se bloquea con un error.",
+   "s": 172.97,
+   "e": 174.24,
+   "micro": 0
+  },
+  {
+   "t": "Entonces conectas en orden:",
+   "s": 175.13,
+   "e": 176.67,
+   "micro": 0
+  },
+  {
+   "t": "primero la batería,",
+   "s": 177.49,
+   "e": 178.55,
+   "micro": 0
+  },
+  {
+   "t": "para que el inversor tenga una referencia estable, y después los paneles.",
+   "s": 178.87,
+   "e": 182.83,
+   "micro": 1
+  },
+  {
+   "t": "Y entre cada parte pones su breaker o su fusible:",
+   "s": 183.28,
+   "e": 185.98,
+   "micro": 0
+  },
+  {
+   "t": "entre los paneles y el inversor,",
+   "s": 186.39,
+   "e": 187.92,
+   "micro": 0
+  },
+  {
+   "t": "y entre la batería y el inversor.",
+   "s": 188.32,
+   "e": 189.98,
+   "micro": 0
+  },
+  {
+   "t": "Si algo falla, se corta ahí,",
+   "s": 190.82,
+   "e": 192.67,
+   "micro": 1
+  },
+  {
+   "t": "y no en tu casa.",
+   "s": 192.99,
+   "e": 193.96,
+   "micro": 0
+  },
+  {
+   "t": "Pero los cables que usaste son finitos,",
+   "s": 194.58,
+   "e": 196.9,
+   "micro": 0
+  },
+  {
+   "t": "los que tenías guardados.",
+   "s": 197.25,
+   "e": 198.52,
+   "micro": 0
+  },
+  {
+   "t": "Por ahí pasa mucha corriente, el cable se calienta,",
+   "s": 199.27,
+   "e": 202.24,
+   "micro": 1
+  },
+  {
+   "t": "y un cable caliente es el comienzo de un incendio.",
+   "s": 202.6,
+   "e": 205.23,
+   "micro": 0
+  },
+  {
+   "t": "Entonces usas el cable del grosor correcto para la corriente que va a pasar,",
+   "s": 205.76,
+   "e": 209.84,
+   "micro": 0
+  },
+  {
+   "t": "con conectores hechos para paneles,",
+   "s": 210.22,
+   "e": 212.09,
+   "micro": 0
+  },
+  {
+   "t": "bien apretados y protegidos del agua.",
+   "s": 212.5,
+   "e": 214.52,
+   "micro": 0
+  },
+  {
+   "t": "Un conector flojo o mojado también da problemas.",
+   "s": 215.31,
+   "e": 218.29,
+   "micro": 1
+  },
+  {
+   "t": "Pero todavía falta algo que no se ve:",
+   "s": 219.07,
+   "e": 221.01,
+   "micro": 0
+  },
+  {
+   "t": "la tierra.",
+   "s": 221.59,
+   "e": 222.19,
+   "micro": 0
+  },
+  {
+   "t": "Entonces conectas la estructura de los paneles y el inversor a tierra,",
+   "s": 223.07,
+   "e": 226.74,
+   "micro": 0
+  },
+  {
+   "t": "para que si hay una falla o una descarga,",
+   "s": 227.26,
+   "e": 229.5,
+   "micro": 0
+  },
+  {
+   "t": "la corriente se vaya al suelo y no a la persona que lo toque.",
+   "s": 229.92,
+   "e": 233.16,
+   "micro": 0
+  },
+  {
+   "t": "Y si hasta aquí esto te está sirviendo, suscríbete,",
+   "s": 233.86,
+   "e": 236.71,
+   "micro": 1
+  },
+  {
+   "t": "que en este canal te explico cómo funcionan las cosas de tu casa, por dentro, sin palabras raras.",
+   "s": 237.08,
+   "e": 242.17,
+   "micro": 2
+  },
+  {
+   "t": "Ahora viene la parte que casi nadie te explica.",
+   "s": 242.85,
+   "e": 245.33,
+   "micro": 0
+  },
+  {
+   "t": "Pero ahora,",
+   "s": 246.22,
+   "e": 246.79,
+   "micro": 0
+  },
+  {
+   "t": "a las tres de la tarde,",
+   "s": 247.06,
+   "e": 248.14,
+   "micro": 0
+  },
+  {
+   "t": "la sombra de un árbol tapa un solo panel…",
+   "s": 248.53,
+   "e": 250.81,
+   "micro": 0
+  },
+  {
+   "t": "y baja la producción de toda la fila.",
+   "s": 251.4,
+   "e": 253.46,
+   "micro": 1
+  },
+  {
+   "t": "Entonces cuidas que no les dé sombra,",
+   "s": 254.38,
+   "e": 256.26,
+   "micro": 0
+  },
+  {
+   "t": "y no mezclas paneles que miran hacia lados diferentes en la misma entrada del inversor.",
+   "s": 256.65,
+   "e": 261.08,
+   "micro": 0
+  },
+  {
+   "t": "Cada orientación va por su lado.",
+   "s": 262.2,
+   "e": 264.14,
+   "micro": 0
+  },
+  {
+   "t": "Pero los pusiste acostados,",
+   "s": 265.01,
+   "e": 266.55,
+   "micro": 0
+  },
+  {
+   "t": "planos,",
+   "s": 267.18,
+   "e": 267.74,
+   "micro": 0
+  },
+  {
+   "t": "mirando hacia donde cayeron.",
+   "s": 268.19,
+   "e": 269.71,
+   "micro": 0
+  },
+  {
+   "t": "Y producen menos de lo que podrían.",
+   "s": 270.42,
+   "e": 272.29,
+   "micro": 0
+  },
+  {
+   "t": "Entonces los inclinas y los orientas hacia donde el sol pega más tiempo durante el día.",
+   "s": 273.05,
+   "e": 278.06,
+   "micro": 2
+  },
+  {
+   "t": "Un panel bien orientado puede producir bastante más que uno mal puesto,",
+   "s": 278.87,
+   "e": 282.79,
+   "micro": 0
+  },
+  {
+   "t": "con el mismo precio.",
+   "s": 283.1,
+   "e": 284.2,
+   "micro": 0
+  },
+  {
+   "t": "Pero todavía falta la pregunta más importante:",
+   "s": 284.98,
+   "e": 287.55,
+   "micro": 0
+  },
+  {
+   "t": "¿cuántos paneles necesitas?",
+   "s": 288.39,
+   "e": 290.17,
+   "micro": 0
+  },
+  {
+   "t": "Entonces sacas tu factura de luz y haces esta cuenta.",
+   "s": 291.04,
+   "e": 294.32,
+   "micro": 1
+  },
+  {
+   "t": "Lo que gastas al mes,",
+   "s": 295.15,
+   "e": 296.27,
+   "micro": 0
+  },
+  {
+   "t": "dividido entre las horas de sol fuerte del mes,",
+   "s": 296.85,
+   "e": 299.24,
+   "micro": 0
+  },
+  {
+   "t": "dividido entre la potencia de un panel.",
+   "s": 299.82,
+   "e": 301.64,
+   "micro": 0
+  },
+  {
+   "t": "Por ejemplo:",
+   "s": 302.6,
+   "e": 303.17,
+   "micro": 0
+  },
+  {
+   "t": "si gastas trescientos kilovatios hora al mes,",
+   "s": 303.66,
+   "e": 306.26,
+   "micro": 0
+  },
+  {
+   "t": "y tienes unas cinco horas de sol fuerte al día,",
+   "s": 306.66,
+   "e": 309.34,
+   "micro": 0
+  },
+  {
+   "t": "son ciento cincuenta horas al mes.",
+   "s": 309.92,
+   "e": 311.93,
+   "micro": 0
+  },
+  {
+   "t": "Trescientos entre ciento cincuenta da dos kilovatios.",
+   "s": 312.96,
+   "e": 316.1,
+   "micro": 0
+  },
+  {
+   "t": "Con paneles de cuatrocientos vatios,",
+   "s": 316.89,
+   "e": 318.6,
+   "micro": 0
+  },
+  {
+   "t": "eso son cinco paneles.",
+   "s": 318.98,
+   "e": 320.52,
+   "micro": 0
+  },
+  {
+   "t": "Y siempre le dejas un poquito de margen,",
+   "s": 321.25,
+   "e": 323.1,
+   "micro": 0
+  },
+  {
+   "t": "porque el sistema pierde algo de energía en el camino.",
+   "s": 323.57,
+   "e": 326.11,
+   "micro": 0
+  },
+  {
+   "t": "Y cada panel ocupa más o menos dos metros cuadrados de techo.",
+   "s": 326.72,
+   "e": 330.45,
+   "micro": 0
+  },
+  {
+   "t": "Así que mides tu techo antes de comprar.",
+   "s": 331.01,
+   "e": 333.17,
+   "micro": 0
+  },
+  {
+   "t": "Y si gastas el doble, seiscientos kilovatios hora,",
+   "s": 333.71,
+   "e": 336.63,
+   "micro": 0
+  },
+  {
+   "t": "haces la misma cuenta:",
+   "s": 337.02,
+   "e": 338.25,
+   "micro": 0
+  },
+  {
+   "t": "seiscientos entre ciento cincuenta da cuatro kilovatios,",
+   "s": 338.94,
+   "e": 342.36,
+   "micro": 0
+  },
+  {
+   "t": "y con paneles de cuatrocientos vatios son diez paneles.",
+   "s": 343.13,
+   "e": 346.34,
+   "micro": 0
+  },
+  {
+   "t": "Así de simple.",
+   "s": 346.99,
+   "e": 347.79,
+   "micro": 0
+  },
+  {
+   "t": "Por eso la primera persona que tienes que ver no es el vendedor de paneles…",
+   "s": 348.73,
+   "e": 352.07,
+   "micro": 0
+  },
+  {
+   "t": "es tu factura.",
+   "s": 352.59,
+   "e": 353.36,
+   "micro": 0
+  },
+  {
+   "t": "Pero ahora quieres que las baterías aguanten toda la casa,",
+   "s": 353.89,
+   "e": 356.88,
+   "micro": 0
+  },
+  {
+   "t": "con el aire acondicionado y todo.",
+   "s": 357.52,
+   "e": 359.52,
+   "micro": 1
+  },
+  {
+   "t": "Y eso cuesta carísimo.",
+   "s": 360.19,
+   "e": 361.43,
+   "micro": 0
+  },
+  {
+   "t": "Entonces decides qué es lo importante cuando se va la luz:",
+   "s": 362.08,
+   "e": 364.86,
+   "micro": 0
+  },
+  {
+   "t": "la nevera,",
+   "s": 365.41,
+   "e": 366.05,
+   "micro": 0
+  },
+  {
+   "t": "los bombillos,",
+   "s": 366.34,
+   "e": 367.16,
+   "micro": 0
+  },
+  {
+   "t": "el abanico,",
+   "s": 367.52,
+   "e": 368.28,
+   "micro": 0
+  },
+  {
+   "t": "el internet.",
+   "s": 368.59,
+   "e": 369.33,
+   "micro": 0
+  },
+  {
+   "t": "Las baterías se calculan para eso.",
+   "s": 370.06,
+   "e": 371.82,
+   "micro": 0
+  },
+  {
+   "t": "Mucha gente se gasta una fortuna en baterías para toda la casa,",
+   "s": 372.33,
+   "e": 375.48,
+   "micro": 0
+  },
+  {
+   "t": "cuando lo que necesitaba era lo básico.",
+   "s": 376.12,
+   "e": 378.15,
+   "micro": 0
+  },
+  {
+   "t": "Haz la prueba:",
+   "s": 379.0,
+   "e": 379.68,
+   "micro": 0
+  },
+  {
+   "t": "suma lo que gastan la nevera,",
+   "s": 380.21,
+   "e": 381.77,
+   "micro": 0
+  },
+  {
+   "t": "cuatro bombillos,",
+   "s": 382.53,
+   "e": 383.46,
+   "micro": 0
+  },
+  {
+   "t": "un abanico",
+   "s": 383.91,
+   "e": 384.67,
+   "micro": 0
+  },
+  {
+   "t": "y el módem del internet.",
+   "s": 385.14,
+   "e": 386.31,
+   "micro": 0
+  },
+  {
+   "t": "Vas a ver que es muchísimo menos que el aire acondicionado solo.",
+   "s": 387.46,
+   "e": 391.01,
+   "micro": 0
+  },
+  {
+   "t": "Y eso cambia completamente el tamaño,",
+   "s": 391.73,
+   "e": 393.98,
+   "micro": 0
+  },
+  {
+   "t": "y el precio,",
+   "s": 394.51,
+   "e": 395.25,
+   "micro": 0
+  },
+  {
+   "t": "de las baterías que necesitas.",
+   "s": 395.57,
+   "e": 397.05,
+   "micro": 0
+  },
+  {
+   "t": "Pero viene un viento fuerte…",
+   "s": 398.01,
+   "e": 399.42,
+   "micro": 0
+  },
+  {
+   "t": "y los paneles se mueven.",
+   "s": 399.8,
+   "e": 401.13,
+   "micro": 0
+  },
+  {
+   "t": "Si los anclajes son débiles,",
+   "s": 401.75,
+   "e": 403.33,
+   "micro": 0
+  },
+  {
+   "t": "se pueden arrancar.",
+   "s": 403.69,
+   "e": 404.72,
+   "micro": 0
+  },
+  {
+   "t": "Entonces los anclas bien a la estructura del techo,",
+   "s": 405.56,
+   "e": 408.36,
+   "micro": 0
+  },
+  {
+   "t": "con soportes hechos para paneles.",
+   "s": 408.85,
+   "e": 410.86,
+   "micro": 0
+  },
+  {
+   "t": "Y que alguien revise que el techo aguanta el peso.",
+   "s": 411.55,
+   "e": 414.41,
+   "micro": 0
+  },
+  {
+   "t": "Pero pasan los meses, y producen menos.",
+   "s": 415.03,
+   "e": 417.62,
+   "micro": 1
+  },
+  {
+   "t": "Polvo,",
+   "s": 418.23,
+   "e": 418.85,
+   "micro": 0
+  },
+  {
+   "t": "hojas,",
+   "s": 419.3,
+   "e": 419.96,
+   "micro": 0
+  },
+  {
+   "t": "caca de pájaro…",
+   "s": 420.38,
+   "e": 421.5,
+   "micro": 0
+  },
+  {
+   "t": "Entonces los limpias con agua y un paño suave,",
+   "s": 422.19,
+   "e": 425.15,
+   "micro": 1
+  },
+  {
+   "t": "por lo menos una vez al año,",
+   "s": 425.8,
+   "e": 427.39,
+   "micro": 1
+  },
+  {
+   "t": "y revisas el inversor,",
+   "s": 428.15,
+   "e": 429.44,
+   "micro": 0
+  },
+  {
+   "t": "los cables y las baterías de vez en cuando.",
+   "s": 429.98,
+   "e": 432.57,
+   "micro": 2
+  },
+  {
+   "t": "Y si tu inversor tiene aplicación,",
+   "s": 433.28,
+   "e": 435.11,
+   "micro": 0
+  },
+  {
+   "t": "la miras en el celular.",
+   "s": 435.37,
+   "e": 436.44,
+   "micro": 0
+  },
+  {
+   "t": "Ahí ves cuánto producen tus paneles cada día.",
+   "s": 437.25,
+   "e": 439.61,
+   "micro": 0
+  },
+  {
+   "t": "Si un día producen mucho menos sin razón,",
+   "s": 440.27,
+   "e": 442.64,
+   "micro": 0
+  },
+  {
+   "t": "ya sabes que algo pasa:",
+   "s": 443.06,
+   "e": 444.43,
+   "micro": 0
+  },
+  {
+   "t": "sombra, suciedad o una falla.",
+   "s": 444.97,
+   "e": 447.45,
+   "micro": 2
+  },
+  {
+   "t": "Felicidades,",
+   "s": 448.16,
+   "e": 448.94,
+   "micro": 0
+  },
+  {
+   "t": "ya sabes armar un sistema solar completo:",
+   "s": 449.48,
+   "e": 451.68,
+   "micro": 0
+  },
+  {
+   "t": "paneles,",
+   "s": 452.58,
+   "e": 453.19,
+   "micro": 0
+  },
+  {
+   "t": "inversor del tamaño correcto,",
+   "s": 453.56,
+   "e": 455.15,
+   "micro": 0
+  },
+  {
+   "t": "baterías bien configuradas,",
+   "s": 455.66,
+   "e": 457.28,
+   "micro": 0
+  },
+  {
+   "t": "protecciones,",
+   "s": 457.78,
+   "e": 458.52,
+   "micro": 0
+  },
+  {
+   "t": "sin sombra,",
+   "s": 458.91,
+   "e": 459.66,
+   "micro": 0
+  },
+  {
+   "t": "bien anclado…",
+   "s": 459.98,
+   "e": 460.68,
+   "micro": 0
+  },
+  {
+   "t": "y sabes cuántos paneles necesita tu casa.",
+   "s": 461.32,
+   "e": 463.71,
+   "micro": 0
+  },
+  {
+   "t": "Y recuerda:",
+   "s": 464.34,
+   "e": 464.95,
+   "micro": 0
+  },
+  {
+   "t": "la instalación la hace un electricista o un técnico solar.",
+   "s": 465.52,
+   "e": 468.72,
+   "micro": 0
+  },
+  {
+   "t": "Ahora dime en los comentarios:",
+   "s": 469.75,
+   "e": 471.3,
+   "micro": 0
+  },
+  {
+   "t": "¿cuánto pagas de luz al mes?",
+   "s": 472.07,
+   "e": 473.44,
+   "micro": 0
+  },
+  {
+   "t": "Y te digo más o menos cuántos paneles necesitarías.",
+   "s": 474.07,
+   "e": 477.16,
+   "micro": 0
+  }
+ ],
+ "words": [
+  {
+   "w": "Si",
+   "s": 0.04,
+   "e": 0.23
+  },
+  {
+   "w": "pones",
+   "s": 0.23,
+   "e": 0.547
+  },
+  {
+   "w": "un",
+   "s": 0.547,
+   "e": 0.737
+  },
+  {
+   "w": "panel",
+   "s": 0.737,
+   "e": 1.053
+  },
+  {
+   "w": "solar",
+   "s": 1.053,
+   "e": 1.37
+  },
+  {
+   "w": "en",
+   "s": 1.37,
+   "e": 1.56
+  },
+  {
+   "w": "el",
+   "s": 1.56,
+   "e": 1.75
+  },
+  {
+   "w": "techo,",
+   "s": 1.92,
+   "e": 2.262
+  },
+  {
+   "w": "ya",
+   "s": 2.262,
+   "e": 2.427
+  },
+  {
+   "w": "tienes",
+   "s": 2.427,
+   "e": 2.703
+  },
+  {
+   "w": "luz",
+   "s": 2.703,
+   "e": 2.868
+  },
+  {
+   "w": "gratis…",
+   "s": 2.868,
+   "e": 3.21
+  },
+  {
+   "w": "¿verdad?",
+   "s": 3.81,
+   "e": 4.18
+  },
+  {
+   "w": "Pues",
+   "s": 5.2,
+   "e": 5.396
+  },
+  {
+   "w": "no.",
+   "s": 5.396,
+   "e": 5.67
+  },
+  {
+   "w": "Así",
+   "s": 6.55,
+   "e": 6.806
+  },
+  {
+   "w": "como",
+   "s": 6.806,
+   "e": 7.062
+  },
+  {
+   "w": "está,",
+   "s": 7.062,
+   "e": 7.38
+  },
+  {
+   "w": "ese",
+   "s": 7.69,
+   "e": 7.997
+  },
+  {
+   "w": "panel",
+   "s": 7.997,
+   "e": 8.304
+  },
+  {
+   "w": "no",
+   "s": 8.304,
+   "e": 8.488
+  },
+  {
+   "w": "te",
+   "s": 8.488,
+   "e": 8.672
+  },
+  {
+   "w": "prende",
+   "s": 8.672,
+   "e": 8.979
+  },
+  {
+   "w": "ni",
+   "s": 8.979,
+   "e": 9.163
+  },
+  {
+   "w": "un",
+   "s": 9.163,
+   "e": 9.347
+  },
+  {
+   "w": "bombillo.",
+   "s": 9.347,
+   "e": 9.85
+  },
+  {
+   "w": "Y",
+   "s": 10.63,
+   "e": 10.804
+  },
+  {
+   "w": "si",
+   "s": 10.804,
+   "e": 10.978
+  },
+  {
+   "w": "lo",
+   "s": 10.978,
+   "e": 11.151
+  },
+  {
+   "w": "conectas",
+   "s": 11.151,
+   "e": 11.557
+  },
+  {
+   "w": "mal,",
+   "s": 11.557,
+   "e": 11.8
+  },
+  {
+   "w": "puedes",
+   "s": 12.24,
+   "e": 12.537
+  },
+  {
+   "w": "quemar",
+   "s": 12.537,
+   "e": 12.834
+  },
+  {
+   "w": "el",
+   "s": 12.834,
+   "e": 13.013
+  },
+  {
+   "w": "inversor…",
+   "s": 13.013,
+   "e": 13.5
+  },
+  {
+   "w": "o",
+   "s": 14.17,
+   "e": 14.325
+  },
+  {
+   "w": "la",
+   "s": 14.325,
+   "e": 14.48
+  },
+  {
+   "w": "casa.",
+   "s": 14.48,
+   "e": 14.8
+  },
+  {
+   "w": "Hoy",
+   "s": 15.87,
+   "e": 16.08
+  },
+  {
+   "w": "vamos",
+   "s": 16.34,
+   "e": 16.648
+  },
+  {
+   "w": "a",
+   "s": 16.648,
+   "e": 16.833
+  },
+  {
+   "w": "armar",
+   "s": 16.833,
+   "e": 17.141
+  },
+  {
+   "w": "un",
+   "s": 17.141,
+   "e": 17.326
+  },
+  {
+   "w": "sistema",
+   "s": 17.326,
+   "e": 17.757
+  },
+  {
+   "w": "solar",
+   "s": 17.757,
+   "e": 18.065
+  },
+  {
+   "w": "completo,",
+   "s": 18.065,
+   "e": 18.57
+  },
+  {
+   "w": "desde",
+   "s": 18.94,
+   "e": 19.253
+  },
+  {
+   "w": "cero,",
+   "s": 19.253,
+   "e": 19.64
+  },
+  {
+   "w": "y",
+   "s": 20.09,
+   "e": 20.266
+  },
+  {
+   "w": "cada",
+   "s": 20.266,
+   "e": 20.559
+  },
+  {
+   "w": "vez",
+   "s": 20.559,
+   "e": 20.734
+  },
+  {
+   "w": "que",
+   "s": 20.734,
+   "e": 20.91
+  },
+  {
+   "w": "creas",
+   "s": 20.91,
+   "e": 21.203
+  },
+  {
+   "w": "que",
+   "s": 21.203,
+   "e": 21.378
+  },
+  {
+   "w": "ya",
+   "s": 21.378,
+   "e": 21.554
+  },
+  {
+   "w": "está",
+   "s": 21.554,
+   "e": 21.847
+  },
+  {
+   "w": "listo…",
+   "s": 21.847,
+   "e": 22.21
+  },
+  {
+   "w": "te",
+   "s": 23.31,
+   "e": 23.447
+  },
+  {
+   "w": "voy",
+   "s": 23.447,
+   "e": 23.583
+  },
+  {
+   "w": "a",
+   "s": 23.583,
+   "e": 23.72
+  },
+  {
+   "w": "enseñar",
+   "s": 23.72,
+   "e": 24.038
+  },
+  {
+   "w": "lo",
+   "s": 24.038,
+   "e": 24.175
+  },
+  {
+   "w": "que",
+   "s": 24.175,
+   "e": 24.311
+  },
+  {
+   "w": "le",
+   "s": 24.311,
+   "e": 24.448
+  },
+  {
+   "w": "falta.",
+   "s": 24.448,
+   "e": 24.73
+  },
+  {
+   "w": "Quédate",
+   "s": 25.38,
+   "e": 25.786
+  },
+  {
+   "w": "hasta",
+   "s": 25.786,
+   "e": 26.076
+  },
+  {
+   "w": "el",
+   "s": 26.076,
+   "e": 26.25
+  },
+  {
+   "w": "final,",
+   "s": 26.25,
+   "e": 26.61
+  },
+  {
+   "w": "porque",
+   "s": 27.02,
+   "e": 27.32
+  },
+  {
+   "w": "al",
+   "s": 27.32,
+   "e": 27.5
+  },
+  {
+   "w": "final",
+   "s": 27.5,
+   "e": 27.8
+  },
+  {
+   "w": "vas",
+   "s": 27.8,
+   "e": 27.98
+  },
+  {
+   "w": "a",
+   "s": 27.98,
+   "e": 28.159
+  },
+  {
+   "w": "saber",
+   "s": 28.159,
+   "e": 28.459
+  },
+  {
+   "w": "exactamente",
+   "s": 28.459,
+   "e": 29.119
+  },
+  {
+   "w": "cuántos",
+   "s": 29.119,
+   "e": 29.419
+  },
+  {
+   "w": "paneles",
+   "s": 29.419,
+   "e": 29.839
+  },
+  {
+   "w": "necesita",
+   "s": 29.839,
+   "e": 30.378
+  },
+  {
+   "w": "tu",
+   "s": 30.378,
+   "e": 30.558
+  },
+  {
+   "w": "casa.",
+   "s": 30.558,
+   "e": 30.93
+  },
+  {
+   "w": "Si",
+   "s": 31.56,
+   "e": 31.743
+  },
+  {
+   "w": "pones",
+   "s": 31.743,
+   "e": 32.049
+  },
+  {
+   "w": "un",
+   "s": 32.049,
+   "e": 32.233
+  },
+  {
+   "w": "panel",
+   "s": 32.233,
+   "e": 32.539
+  },
+  {
+   "w": "en",
+   "s": 32.539,
+   "e": 32.722
+  },
+  {
+   "w": "el",
+   "s": 32.722,
+   "e": 32.905
+  },
+  {
+   "w": "techo,",
+   "s": 32.905,
+   "e": 33.285
+  },
+  {
+   "w": "ya",
+   "s": 33.285,
+   "e": 33.468
+  },
+  {
+   "w": "tienes",
+   "s": 33.468,
+   "e": 33.774
+  },
+  {
+   "w": "electricidad.",
+   "s": 33.774,
+   "e": 34.52
+  },
+  {
+   "w": "Pero",
+   "s": 35.38,
+   "e": 35.662
+  },
+  {
+   "w": "esa",
+   "s": 35.662,
+   "e": 35.943
+  },
+  {
+   "w": "electricidad",
+   "s": 35.943,
+   "e": 36.563
+  },
+  {
+   "w": "sale",
+   "s": 36.563,
+   "e": 36.845
+  },
+  {
+   "w": "en",
+   "s": 36.845,
+   "e": 37.014
+  },
+  {
+   "w": "corriente",
+   "s": 37.014,
+   "e": 37.408
+  },
+  {
+   "w": "directa,",
+   "s": 37.408,
+   "e": 37.87
+  },
+  {
+   "w": "y",
+   "s": 38.18,
+   "e": 38.371
+  },
+  {
+   "w": "tu",
+   "s": 38.371,
+   "e": 38.561
+  },
+  {
+   "w": "nevera,",
+   "s": 38.561,
+   "e": 39.082
+  },
+  {
+   "w": "tu",
+   "s": 39.082,
+   "e": 39.273
+  },
+  {
+   "w": "televisor",
+   "s": 39.273,
+   "e": 39.845
+  },
+  {
+   "w": "y",
+   "s": 39.845,
+   "e": 40.036
+  },
+  {
+   "w": "tus",
+   "s": 40.036,
+   "e": 40.226
+  },
+  {
+   "w": "abanicos",
+   "s": 40.226,
+   "e": 40.798
+  },
+  {
+   "w": "funcionan",
+   "s": 40.798,
+   "e": 41.243
+  },
+  {
+   "w": "con",
+   "s": 41.243,
+   "e": 41.434
+  },
+  {
+   "w": "corriente",
+   "s": 41.434,
+   "e": 41.879
+  },
+  {
+   "w": "alterna.",
+   "s": 41.879,
+   "e": 42.4
+  },
+  {
+   "w": "Si",
+   "s": 43.29,
+   "e": 43.473
+  },
+  {
+   "w": "la",
+   "s": 43.473,
+   "e": 43.656
+  },
+  {
+   "w": "conectas",
+   "s": 43.656,
+   "e": 44.083
+  },
+  {
+   "w": "directo,",
+   "s": 44.083,
+   "e": 44.582
+  },
+  {
+   "w": "no",
+   "s": 44.582,
+   "e": 44.765
+  },
+  {
+   "w": "funciona",
+   "s": 44.765,
+   "e": 45.192
+  },
+  {
+   "w": "nada.",
+   "s": 45.192,
+   "e": 45.57
+  },
+  {
+   "w": "Entonces",
+   "s": 46.32,
+   "e": 46.739
+  },
+  {
+   "w": "pones",
+   "s": 46.739,
+   "e": 47.039
+  },
+  {
+   "w": "un",
+   "s": 47.039,
+   "e": 47.219
+  },
+  {
+   "w": "inversor.",
+   "s": 47.219,
+   "e": 47.71
+  },
+  {
+   "w": "El",
+   "s": 48.49,
+   "e": 48.667
+  },
+  {
+   "w": "inversor",
+   "s": 48.667,
+   "e": 49.081
+  },
+  {
+   "w": "agarra",
+   "s": 49.081,
+   "e": 49.494
+  },
+  {
+   "w": "la",
+   "s": 49.494,
+   "e": 49.672
+  },
+  {
+   "w": "corriente",
+   "s": 49.672,
+   "e": 50.085
+  },
+  {
+   "w": "del",
+   "s": 50.085,
+   "e": 50.262
+  },
+  {
+   "w": "panel",
+   "s": 50.262,
+   "e": 50.558
+  },
+  {
+   "w": "y",
+   "s": 50.558,
+   "e": 50.735
+  },
+  {
+   "w": "la",
+   "s": 50.735,
+   "e": 50.912
+  },
+  {
+   "w": "convierte",
+   "s": 50.912,
+   "e": 51.326
+  },
+  {
+   "w": "en",
+   "s": 51.326,
+   "e": 51.503
+  },
+  {
+   "w": "la",
+   "s": 51.503,
+   "e": 51.68
+  },
+  {
+   "w": "corriente",
+   "s": 51.68,
+   "e": 52.094
+  },
+  {
+   "w": "que",
+   "s": 52.094,
+   "e": 52.271
+  },
+  {
+   "w": "usa",
+   "s": 52.271,
+   "e": 52.566
+  },
+  {
+   "w": "tu",
+   "s": 52.566,
+   "e": 52.744
+  },
+  {
+   "w": "casa.",
+   "s": 52.744,
+   "e": 53.11
+  },
+  {
+   "w": "Eso",
+   "s": 53.91,
+   "e": 54.163
+  },
+  {
+   "w": "es",
+   "s": 54.163,
+   "e": 54.315
+  },
+  {
+   "w": "lo",
+   "s": 54.315,
+   "e": 54.467
+  },
+  {
+   "w": "que",
+   "s": 54.467,
+   "e": 54.619
+  },
+  {
+   "w": "hace",
+   "s": 54.619,
+   "e": 54.873
+  },
+  {
+   "w": "un",
+   "s": 54.873,
+   "e": 55.025
+  },
+  {
+   "w": "inversor.",
+   "s": 55.025,
+   "e": 55.44
+  },
+  {
+   "w": "¿Y",
+   "s": 56.43,
+   "e": 56.594
+  },
+  {
+   "w": "cómo",
+   "s": 56.594,
+   "e": 56.867
+  },
+  {
+   "w": "sale",
+   "s": 56.867,
+   "e": 57.141
+  },
+  {
+   "w": "electricidad",
+   "s": 57.141,
+   "e": 57.742
+  },
+  {
+   "w": "de",
+   "s": 57.742,
+   "e": 57.906
+  },
+  {
+   "w": "un",
+   "s": 57.906,
+   "e": 58.07
+  },
+  {
+   "w": "vidrio",
+   "s": 58.07,
+   "e": 58.343
+  },
+  {
+   "w": "en",
+   "s": 58.343,
+   "e": 58.507
+  },
+  {
+   "w": "el",
+   "s": 58.507,
+   "e": 58.671
+  },
+  {
+   "w": "techo?",
+   "s": 58.671,
+   "e": 59.01
+  },
+  {
+   "w": "Mira",
+   "s": 59.75,
+   "e": 60.025
+  },
+  {
+   "w": "por",
+   "s": 60.025,
+   "e": 60.189
+  },
+  {
+   "w": "dentro.",
+   "s": 60.189,
+   "e": 60.53
+  },
+  {
+   "w": "El",
+   "s": 61.48,
+   "e": 61.658
+  },
+  {
+   "w": "panel",
+   "s": 61.658,
+   "e": 61.954
+  },
+  {
+   "w": "está",
+   "s": 61.954,
+   "e": 62.25
+  },
+  {
+   "w": "hecho",
+   "s": 62.25,
+   "e": 62.546
+  },
+  {
+   "w": "de",
+   "s": 62.546,
+   "e": 62.724
+  },
+  {
+   "w": "muchas",
+   "s": 62.724,
+   "e": 63.02
+  },
+  {
+   "w": "celdas",
+   "s": 63.02,
+   "e": 63.316
+  },
+  {
+   "w": "de",
+   "s": 63.316,
+   "e": 63.494
+  },
+  {
+   "w": "silicio.",
+   "s": 63.494,
+   "e": 63.98
+  },
+  {
+   "w": "Cuando",
+   "s": 64.73,
+   "e": 65.039
+  },
+  {
+   "w": "la",
+   "s": 65.039,
+   "e": 65.225
+  },
+  {
+   "w": "luz",
+   "s": 65.225,
+   "e": 65.41
+  },
+  {
+   "w": "del",
+   "s": 65.41,
+   "e": 65.596
+  },
+  {
+   "w": "sol",
+   "s": 65.596,
+   "e": 65.781
+  },
+  {
+   "w": "les",
+   "s": 65.781,
+   "e": 65.967
+  },
+  {
+   "w": "pega,",
+   "s": 65.967,
+   "e": 66.35
+  },
+  {
+   "w": "empuja",
+   "s": 66.68,
+   "e": 67.094
+  },
+  {
+   "w": "los",
+   "s": 67.094,
+   "e": 67.271
+  },
+  {
+   "w": "electrones",
+   "s": 67.271,
+   "e": 67.803
+  },
+  {
+   "w": "dentro",
+   "s": 67.803,
+   "e": 68.099
+  },
+  {
+   "w": "de",
+   "s": 68.099,
+   "e": 68.276
+  },
+  {
+   "w": "la",
+   "s": 68.276,
+   "e": 68.453
+  },
+  {
+   "w": "celda,",
+   "s": 68.453,
+   "e": 68.82
+  },
+  {
+   "w": "y",
+   "s": 69.19,
+   "e": 69.362
+  },
+  {
+   "w": "esos",
+   "s": 69.362,
+   "e": 69.648
+  },
+  {
+   "w": "electrones",
+   "s": 69.648,
+   "e": 70.163
+  },
+  {
+   "w": "se",
+   "s": 70.163,
+   "e": 70.335
+  },
+  {
+   "w": "mueven",
+   "s": 70.335,
+   "e": 70.621
+  },
+  {
+   "w": "por",
+   "s": 70.621,
+   "e": 70.793
+  },
+  {
+   "w": "los",
+   "s": 70.793,
+   "e": 70.965
+  },
+  {
+   "w": "cables.",
+   "s": 70.965,
+   "e": 71.32
+  },
+  {
+   "w": "Ese",
+   "s": 71.95,
+   "e": 72.244
+  },
+  {
+   "w": "movimiento",
+   "s": 72.244,
+   "e": 72.774
+  },
+  {
+   "w": "es",
+   "s": 72.774,
+   "e": 72.951
+  },
+  {
+   "w": "la",
+   "s": 72.951,
+   "e": 73.127
+  },
+  {
+   "w": "corriente.",
+   "s": 73.127,
+   "e": 73.61
+  },
+  {
+   "w": "Sin",
+   "s": 74.45,
+   "e": 74.696
+  },
+  {
+   "w": "sol,",
+   "s": 74.696,
+   "e": 75.04
+  },
+  {
+   "w": "no",
+   "s": 75.62,
+   "e": 75.823
+  },
+  {
+   "w": "hay",
+   "s": 75.823,
+   "e": 76.026
+  },
+  {
+   "w": "empujón…",
+   "s": 76.026,
+   "e": 76.58
+  },
+  {
+   "w": "y",
+   "s": 77.08,
+   "e": 77.281
+  },
+  {
+   "w": "no",
+   "s": 77.281,
+   "e": 77.481
+  },
+  {
+   "w": "hay",
+   "s": 77.481,
+   "e": 77.682
+  },
+  {
+   "w": "corriente.",
+   "s": 77.682,
+   "e": 78.23
+  },
+  {
+   "w": "Pero",
+   "s": 79.07,
+   "e": 79.371
+  },
+  {
+   "w": "compraste",
+   "s": 79.371,
+   "e": 79.792
+  },
+  {
+   "w": "el",
+   "s": 79.792,
+   "e": 79.973
+  },
+  {
+   "w": "inversor",
+   "s": 79.973,
+   "e": 80.394
+  },
+  {
+   "w": "más",
+   "s": 80.394,
+   "e": 80.574
+  },
+  {
+   "w": "barato",
+   "s": 80.574,
+   "e": 80.996
+  },
+  {
+   "w": "que",
+   "s": 80.996,
+   "e": 81.176
+  },
+  {
+   "w": "encontraste,",
+   "s": 81.176,
+   "e": 81.79
+  },
+  {
+   "w": "y",
+   "s": 82.34,
+   "e": 82.502
+  },
+  {
+   "w": "es",
+   "s": 82.502,
+   "e": 82.664
+  },
+  {
+   "w": "más",
+   "s": 82.664,
+   "e": 82.827
+  },
+  {
+   "w": "pequeño",
+   "s": 82.827,
+   "e": 83.205
+  },
+  {
+   "w": "que",
+   "s": 83.205,
+   "e": 83.368
+  },
+  {
+   "w": "lo",
+   "s": 83.368,
+   "e": 83.53
+  },
+  {
+   "w": "que",
+   "s": 83.53,
+   "e": 83.692
+  },
+  {
+   "w": "dan",
+   "s": 83.692,
+   "e": 83.854
+  },
+  {
+   "w": "tus",
+   "s": 83.854,
+   "e": 84.017
+  },
+  {
+   "w": "paneles.",
+   "s": 84.017,
+   "e": 84.46
+  },
+  {
+   "w": "Se",
+   "s": 85.08,
+   "e": 85.281
+  },
+  {
+   "w": "calienta,",
+   "s": 85.281,
+   "e": 85.83
+  },
+  {
+   "w": "se",
+   "s": 86.22,
+   "e": 86.449
+  },
+  {
+   "w": "sobrecarga",
+   "s": 86.449,
+   "e": 87.136
+  },
+  {
+   "w": "y",
+   "s": 87.136,
+   "e": 87.366
+  },
+  {
+   "w": "dura",
+   "s": 87.366,
+   "e": 87.747
+  },
+  {
+   "w": "muy",
+   "s": 87.747,
+   "e": 87.977
+  },
+  {
+   "w": "poco.",
+   "s": 87.977,
+   "e": 88.45
+  },
+  {
+   "w": "Entonces",
+   "s": 89.11,
+   "e": 89.55
+  },
+  {
+   "w": "escoges",
+   "s": 89.55,
+   "e": 89.989
+  },
+  {
+   "w": "un",
+   "s": 89.989,
+   "e": 90.178
+  },
+  {
+   "w": "inversor",
+   "s": 90.178,
+   "e": 90.618
+  },
+  {
+   "w": "del",
+   "s": 90.618,
+   "e": 90.806
+  },
+  {
+   "w": "tamaño",
+   "s": 90.806,
+   "e": 91.246
+  },
+  {
+   "w": "correcto",
+   "s": 91.246,
+   "e": 91.686
+  },
+  {
+   "w": "para",
+   "s": 91.686,
+   "e": 92.0
+  },
+  {
+   "w": "la",
+   "s": 92.0,
+   "e": 92.188
+  },
+  {
+   "w": "potencia",
+   "s": 92.188,
+   "e": 92.628
+  },
+  {
+   "w": "de",
+   "s": 92.628,
+   "e": 92.816
+  },
+  {
+   "w": "tus",
+   "s": 92.816,
+   "e": 93.005
+  },
+  {
+   "w": "paneles,",
+   "s": 93.005,
+   "e": 93.52
+  },
+  {
+   "w": "y",
+   "s": 94.14,
+   "e": 94.304
+  },
+  {
+   "w": "para",
+   "s": 94.304,
+   "e": 94.577
+  },
+  {
+   "w": "lo",
+   "s": 94.577,
+   "e": 94.741
+  },
+  {
+   "w": "que",
+   "s": 94.741,
+   "e": 94.904
+  },
+  {
+   "w": "vas",
+   "s": 94.904,
+   "e": 95.068
+  },
+  {
+   "w": "a",
+   "s": 95.068,
+   "e": 95.232
+  },
+  {
+   "w": "prender",
+   "s": 95.232,
+   "e": 95.505
+  },
+  {
+   "w": "al",
+   "s": 95.505,
+   "e": 95.669
+  },
+  {
+   "w": "mismo",
+   "s": 95.669,
+   "e": 95.942
+  },
+  {
+   "w": "tiempo.",
+   "s": 95.942,
+   "e": 96.28
+  },
+  {
+   "w": "Y",
+   "s": 97.07,
+   "e": 97.255
+  },
+  {
+   "w": "lo",
+   "s": 97.255,
+   "e": 97.44
+  },
+  {
+   "w": "pones",
+   "s": 97.44,
+   "e": 97.748
+  },
+  {
+   "w": "en",
+   "s": 97.748,
+   "e": 97.933
+  },
+  {
+   "w": "un",
+   "s": 97.933,
+   "e": 98.118
+  },
+  {
+   "w": "lugar",
+   "s": 98.118,
+   "e": 98.426
+  },
+  {
+   "w": "fresco,",
+   "s": 98.426,
+   "e": 98.808
+  },
+  {
+   "w": "con",
+   "s": 98.808,
+   "e": 98.993
+  },
+  {
+   "w": "aire",
+   "s": 98.993,
+   "e": 99.301
+  },
+  {
+   "w": "alrededor,",
+   "s": 99.301,
+   "e": 99.93
+  },
+  {
+   "w": "no",
+   "s": 100.37,
+   "e": 100.537
+  },
+  {
+   "w": "encerrado",
+   "s": 100.537,
+   "e": 101.039
+  },
+  {
+   "w": "en",
+   "s": 101.039,
+   "e": 101.206
+  },
+  {
+   "w": "un",
+   "s": 101.206,
+   "e": 101.373
+  },
+  {
+   "w": "cuarto",
+   "s": 101.373,
+   "e": 101.652
+  },
+  {
+   "w": "caliente",
+   "s": 101.652,
+   "e": 102.042
+  },
+  {
+   "w": "al",
+   "s": 102.042,
+   "e": 102.21
+  },
+  {
+   "w": "lado",
+   "s": 102.21,
+   "e": 102.488
+  },
+  {
+   "w": "de",
+   "s": 102.488,
+   "e": 102.656
+  },
+  {
+   "w": "la",
+   "s": 102.656,
+   "e": 102.823
+  },
+  {
+   "w": "estufa.",
+   "s": 102.823,
+   "e": 103.28
+  },
+  {
+   "w": "El",
+   "s": 104.04,
+   "e": 104.227
+  },
+  {
+   "w": "inversor",
+   "s": 104.227,
+   "e": 104.664
+  },
+  {
+   "w": "trabaja",
+   "s": 104.664,
+   "e": 105.101
+  },
+  {
+   "w": "duro",
+   "s": 105.101,
+   "e": 105.413
+  },
+  {
+   "w": "todo",
+   "s": 105.413,
+   "e": 105.726
+  },
+  {
+   "w": "el",
+   "s": 105.726,
+   "e": 105.913
+  },
+  {
+   "w": "día,",
+   "s": 105.913,
+   "e": 106.3
+  },
+  {
+   "w": "y",
+   "s": 106.78,
+   "e": 106.965
+  },
+  {
+   "w": "si",
+   "s": 106.965,
+   "e": 107.149
+  },
+  {
+   "w": "no",
+   "s": 107.149,
+   "e": 107.334
+  },
+  {
+   "w": "respira,",
+   "s": 107.334,
+   "e": 107.839
+  },
+  {
+   "w": "se",
+   "s": 107.839,
+   "e": 108.023
+  },
+  {
+   "w": "calienta",
+   "s": 108.023,
+   "e": 108.454
+  },
+  {
+   "w": "y",
+   "s": 108.454,
+   "e": 108.639
+  },
+  {
+   "w": "se",
+   "s": 108.639,
+   "e": 108.824
+  },
+  {
+   "w": "apaga",
+   "s": 108.824,
+   "e": 109.254
+  },
+  {
+   "w": "para",
+   "s": 109.254,
+   "e": 109.562
+  },
+  {
+   "w": "protegerse.",
+   "s": 109.562,
+   "e": 110.19
+  },
+  {
+   "w": "Pero",
+   "s": 111.07,
+   "e": 111.366
+  },
+  {
+   "w": "llegan",
+   "s": 111.366,
+   "e": 111.663
+  },
+  {
+   "w": "las",
+   "s": 111.663,
+   "e": 111.841
+  },
+  {
+   "w": "siete",
+   "s": 111.841,
+   "e": 112.137
+  },
+  {
+   "w": "de",
+   "s": 112.137,
+   "e": 112.315
+  },
+  {
+   "w": "la",
+   "s": 112.315,
+   "e": 112.493
+  },
+  {
+   "w": "noche.",
+   "s": 112.493,
+   "e": 112.86
+  },
+  {
+   "w": "Se",
+   "s": 113.37,
+   "e": 113.595
+  },
+  {
+   "w": "va",
+   "s": 113.595,
+   "e": 113.82
+  },
+  {
+   "w": "el",
+   "s": 113.82,
+   "e": 114.045
+  },
+  {
+   "w": "sol…",
+   "s": 114.045,
+   "e": 114.36
+  },
+  {
+   "w": "y",
+   "s": 114.89,
+   "e": 115.105
+  },
+  {
+   "w": "se",
+   "s": 115.105,
+   "e": 115.32
+  },
+  {
+   "w": "va",
+   "s": 115.32,
+   "e": 115.534
+  },
+  {
+   "w": "tu",
+   "s": 115.534,
+   "e": 115.749
+  },
+  {
+   "w": "luz.",
+   "s": 115.749,
+   "e": 116.05
+  },
+  {
+   "w": "Justo",
+   "s": 116.84,
+   "e": 117.214
+  },
+  {
+   "w": "cuando",
+   "s": 117.214,
+   "e": 117.588
+  },
+  {
+   "w": "más",
+   "s": 117.588,
+   "e": 117.813
+  },
+  {
+   "w": "la",
+   "s": 117.813,
+   "e": 118.037
+  },
+  {
+   "w": "necesitas.",
+   "s": 118.037,
+   "e": 118.8
+  },
+  {
+   "w": "Entonces",
+   "s": 119.85,
+   "e": 120.292
+  },
+  {
+   "w": "le",
+   "s": 120.292,
+   "e": 120.481
+  },
+  {
+   "w": "pones",
+   "s": 120.481,
+   "e": 120.796
+  },
+  {
+   "w": "baterías.",
+   "s": 120.796,
+   "e": 121.44
+  },
+  {
+   "w": "De",
+   "s": 122.02,
+   "e": 122.203
+  },
+  {
+   "w": "día,",
+   "s": 122.203,
+   "e": 122.58
+  },
+  {
+   "w": "lo",
+   "s": 122.58,
+   "e": 122.763
+  },
+  {
+   "w": "que",
+   "s": 122.763,
+   "e": 122.946
+  },
+  {
+   "w": "sobra",
+   "s": 122.946,
+   "e": 123.25
+  },
+  {
+   "w": "del",
+   "s": 123.25,
+   "e": 123.433
+  },
+  {
+   "w": "sol",
+   "s": 123.433,
+   "e": 123.616
+  },
+  {
+   "w": "se",
+   "s": 123.616,
+   "e": 123.799
+  },
+  {
+   "w": "guarda",
+   "s": 123.799,
+   "e": 124.103
+  },
+  {
+   "w": "en",
+   "s": 124.103,
+   "e": 124.286
+  },
+  {
+   "w": "las",
+   "s": 124.286,
+   "e": 124.469
+  },
+  {
+   "w": "baterías,",
+   "s": 124.469,
+   "e": 125.09
+  },
+  {
+   "w": "y",
+   "s": 125.54,
+   "e": 125.715
+  },
+  {
+   "w": "de",
+   "s": 125.715,
+   "e": 125.89
+  },
+  {
+   "w": "noche",
+   "s": 125.89,
+   "e": 126.182
+  },
+  {
+   "w": "la",
+   "s": 126.182,
+   "e": 126.357
+  },
+  {
+   "w": "casa",
+   "s": 126.357,
+   "e": 126.649
+  },
+  {
+   "w": "sigue",
+   "s": 126.649,
+   "e": 126.941
+  },
+  {
+   "w": "prendida.",
+   "s": 126.941,
+   "e": 127.42
+  },
+  {
+   "w": "Y",
+   "s": 128.24,
+   "e": 128.392
+  },
+  {
+   "w": "aquí",
+   "s": 128.392,
+   "e": 128.745
+  },
+  {
+   "w": "ojo",
+   "s": 128.745,
+   "e": 128.998
+  },
+  {
+   "w": "con",
+   "s": 128.998,
+   "e": 129.149
+  },
+  {
+   "w": "el",
+   "s": 129.149,
+   "e": 129.301
+  },
+  {
+   "w": "tipo",
+   "s": 129.301,
+   "e": 129.553
+  },
+  {
+   "w": "de",
+   "s": 129.553,
+   "e": 129.705
+  },
+  {
+   "w": "batería.",
+   "s": 129.705,
+   "e": 130.22
+  },
+  {
+   "w": "Las",
+   "s": 130.97,
+   "e": 131.176
+  },
+  {
+   "w": "de",
+   "s": 131.176,
+   "e": 131.382
+  },
+  {
+   "w": "plomo,",
+   "s": 131.382,
+   "e": 131.808
+  },
+  {
+   "w": "las",
+   "s": 131.808,
+   "e": 132.014
+  },
+  {
+   "w": "de",
+   "s": 132.014,
+   "e": 132.22
+  },
+  {
+   "w": "toda",
+   "s": 132.22,
+   "e": 132.563
+  },
+  {
+   "w": "la",
+   "s": 132.563,
+   "e": 132.769
+  },
+  {
+   "w": "vida,",
+   "s": 132.769,
+   "e": 133.195
+  },
+  {
+   "w": "son",
+   "s": 133.195,
+   "e": 133.401
+  },
+  {
+   "w": "más",
+   "s": 133.401,
+   "e": 133.607
+  },
+  {
+   "w": "baratas,",
+   "s": 133.607,
+   "e": 134.17
+  },
+  {
+   "w": "pero",
+   "s": 134.72,
+   "e": 135.001
+  },
+  {
+   "w": "duran",
+   "s": 135.001,
+   "e": 135.281
+  },
+  {
+   "w": "menos",
+   "s": 135.281,
+   "e": 135.562
+  },
+  {
+   "w": "si",
+   "s": 135.562,
+   "e": 135.731
+  },
+  {
+   "w": "las",
+   "s": 135.731,
+   "e": 135.899
+  },
+  {
+   "w": "descargas",
+   "s": 135.899,
+   "e": 136.292
+  },
+  {
+   "w": "mucho.",
+   "s": 136.292,
+   "e": 136.64
+  },
+  {
+   "w": "Las",
+   "s": 137.53,
+   "e": 137.713
+  },
+  {
+   "w": "de",
+   "s": 137.713,
+   "e": 137.895
+  },
+  {
+   "w": "litio",
+   "s": 137.895,
+   "e": 138.2
+  },
+  {
+   "w": "cuestan",
+   "s": 138.2,
+   "e": 138.504
+  },
+  {
+   "w": "más,",
+   "s": 138.504,
+   "e": 138.76
+  },
+  {
+   "w": "pero",
+   "s": 139.14,
+   "e": 139.449
+  },
+  {
+   "w": "aguantan",
+   "s": 139.449,
+   "e": 139.881
+  },
+  {
+   "w": "muchos",
+   "s": 139.881,
+   "e": 140.19
+  },
+  {
+   "w": "más",
+   "s": 140.19,
+   "e": 140.375
+  },
+  {
+   "w": "ciclos",
+   "s": 140.375,
+   "e": 140.684
+  },
+  {
+   "w": "de",
+   "s": 140.684,
+   "e": 140.869
+  },
+  {
+   "w": "carga",
+   "s": 140.869,
+   "e": 141.178
+  },
+  {
+   "w": "y",
+   "s": 141.178,
+   "e": 141.364
+  },
+  {
+   "w": "descarga.",
+   "s": 141.364,
+   "e": 141.87
+  },
+  {
+   "w": "Lo",
+   "s": 142.67,
+   "e": 142.835
+  },
+  {
+   "w": "barato,",
+   "s": 142.835,
+   "e": 143.288
+  },
+  {
+   "w": "aquí,",
+   "s": 143.288,
+   "e": 143.74
+  },
+  {
+   "w": "muchas",
+   "s": 144.19,
+   "e": 144.487
+  },
+  {
+   "w": "veces",
+   "s": 144.487,
+   "e": 144.784
+  },
+  {
+   "w": "sale",
+   "s": 144.784,
+   "e": 145.082
+  },
+  {
+   "w": "caro.",
+   "s": 145.082,
+   "e": 145.45
+  },
+  {
+   "w": "Pero",
+   "s": 146.43,
+   "e": 146.724
+  },
+  {
+   "w": "las",
+   "s": 146.724,
+   "e": 146.901
+  },
+  {
+   "w": "baterías",
+   "s": 146.901,
+   "e": 147.43
+  },
+  {
+   "w": "no",
+   "s": 147.43,
+   "e": 147.607
+  },
+  {
+   "w": "se",
+   "s": 147.607,
+   "e": 147.783
+  },
+  {
+   "w": "cargan",
+   "s": 147.783,
+   "e": 148.078
+  },
+  {
+   "w": "completas,",
+   "s": 148.078,
+   "e": 148.56
+  },
+  {
+   "w": "o",
+   "s": 149.0,
+   "e": 149.16
+  },
+  {
+   "w": "el",
+   "s": 149.16,
+   "e": 149.321
+  },
+  {
+   "w": "sistema",
+   "s": 149.321,
+   "e": 149.695
+  },
+  {
+   "w": "se",
+   "s": 149.695,
+   "e": 149.855
+  },
+  {
+   "w": "apaga",
+   "s": 149.855,
+   "e": 150.229
+  },
+  {
+   "w": "solo.",
+   "s": 150.229,
+   "e": 150.56
+  },
+  {
+   "w": "¿Por",
+   "s": 151.28,
+   "e": 151.418
+  },
+  {
+   "w": "qué?",
+   "s": 151.418,
+   "e": 151.61
+  },
+  {
+   "w": "Porque",
+   "s": 152.28,
+   "e": 152.551
+  },
+  {
+   "w": "el",
+   "s": 152.551,
+   "e": 152.714
+  },
+  {
+   "w": "inversor",
+   "s": 152.714,
+   "e": 153.094
+  },
+  {
+   "w": "estaba",
+   "s": 153.094,
+   "e": 153.473
+  },
+  {
+   "w": "configurado",
+   "s": 153.473,
+   "e": 154.07
+  },
+  {
+   "w": "para",
+   "s": 154.07,
+   "e": 154.341
+  },
+  {
+   "w": "otro",
+   "s": 154.341,
+   "e": 154.613
+  },
+  {
+   "w": "tipo",
+   "s": 154.613,
+   "e": 154.884
+  },
+  {
+   "w": "de",
+   "s": 154.884,
+   "e": 155.047
+  },
+  {
+   "w": "batería.",
+   "s": 155.047,
+   "e": 155.6
+  },
+  {
+   "w": "Entonces",
+   "s": 156.45,
+   "e": 156.871
+  },
+  {
+   "w": "revisas",
+   "s": 156.871,
+   "e": 157.292
+  },
+  {
+   "w": "que",
+   "s": 157.292,
+   "e": 157.472
+  },
+  {
+   "w": "el",
+   "s": 157.472,
+   "e": 157.653
+  },
+  {
+   "w": "inversor",
+   "s": 157.653,
+   "e": 158.073
+  },
+  {
+   "w": "tenga",
+   "s": 158.073,
+   "e": 158.374
+  },
+  {
+   "w": "el",
+   "s": 158.374,
+   "e": 158.554
+  },
+  {
+   "w": "perfil",
+   "s": 158.554,
+   "e": 158.855
+  },
+  {
+   "w": "correcto",
+   "s": 158.855,
+   "e": 159.276
+  },
+  {
+   "w": "de",
+   "s": 159.276,
+   "e": 159.456
+  },
+  {
+   "w": "tu",
+   "s": 159.456,
+   "e": 159.637
+  },
+  {
+   "w": "batería.",
+   "s": 159.637,
+   "e": 160.25
+  },
+  {
+   "w": "Si",
+   "s": 161.1,
+   "e": 161.27
+  },
+  {
+   "w": "es",
+   "s": 161.27,
+   "e": 161.439
+  },
+  {
+   "w": "de",
+   "s": 161.439,
+   "e": 161.609
+  },
+  {
+   "w": "litio,",
+   "s": 161.609,
+   "e": 161.96
+  },
+  {
+   "w": "se",
+   "s": 162.24,
+   "e": 162.426
+  },
+  {
+   "w": "configura",
+   "s": 162.426,
+   "e": 162.985
+  },
+  {
+   "w": "como",
+   "s": 162.985,
+   "e": 163.295
+  },
+  {
+   "w": "litio.",
+   "s": 163.295,
+   "e": 163.68
+  },
+  {
+   "w": "Si",
+   "s": 164.27,
+   "e": 164.441
+  },
+  {
+   "w": "no,",
+   "s": 164.441,
+   "e": 164.68
+  },
+  {
+   "w": "la",
+   "s": 165.2,
+   "e": 165.363
+  },
+  {
+   "w": "batería",
+   "s": 165.363,
+   "e": 165.854
+  },
+  {
+   "w": "sufre",
+   "s": 165.854,
+   "e": 166.126
+  },
+  {
+   "w": "y",
+   "s": 166.126,
+   "e": 166.29
+  },
+  {
+   "w": "dura",
+   "s": 166.29,
+   "e": 166.562
+  },
+  {
+   "w": "menos.",
+   "s": 166.562,
+   "e": 166.9
+  },
+  {
+   "w": "Pero",
+   "s": 167.73,
+   "e": 168.065
+  },
+  {
+   "w": "ahora",
+   "s": 168.065,
+   "e": 168.534
+  },
+  {
+   "w": "conectas",
+   "s": 168.534,
+   "e": 169.002
+  },
+  {
+   "w": "todo",
+   "s": 169.002,
+   "e": 169.337
+  },
+  {
+   "w": "de",
+   "s": 169.337,
+   "e": 169.538
+  },
+  {
+   "w": "una",
+   "s": 169.538,
+   "e": 169.873
+  },
+  {
+   "w": "vez,",
+   "s": 169.873,
+   "e": 170.154
+  },
+  {
+   "w": "sin",
+   "s": 170.154,
+   "e": 170.355
+  },
+  {
+   "w": "orden…",
+   "s": 170.355,
+   "e": 170.77
+  },
+  {
+   "w": "y",
+   "s": 171.24,
+   "e": 171.416
+  },
+  {
+   "w": "el",
+   "s": 171.416,
+   "e": 171.592
+  },
+  {
+   "w": "inversor",
+   "s": 171.592,
+   "e": 172.003
+  },
+  {
+   "w": "no",
+   "s": 172.003,
+   "e": 172.179
+  },
+  {
+   "w": "arranca,",
+   "s": 172.179,
+   "e": 172.66
+  },
+  {
+   "w": "o",
+   "s": 172.97,
+   "e": 173.11
+  },
+  {
+   "w": "se",
+   "s": 173.11,
+   "e": 173.25
+  },
+  {
+   "w": "bloquea",
+   "s": 173.25,
+   "e": 173.67
+  },
+  {
+   "w": "con",
+   "s": 173.67,
+   "e": 173.81
+  },
+  {
+   "w": "un",
+   "s": 173.81,
+   "e": 173.951
+  },
+  {
+   "w": "error.",
+   "s": 173.951,
+   "e": 174.24
+  },
+  {
+   "w": "Entonces",
+   "s": 175.13,
+   "e": 175.595
+  },
+  {
+   "w": "conectas",
+   "s": 175.595,
+   "e": 176.059
+  },
+  {
+   "w": "en",
+   "s": 176.059,
+   "e": 176.258
+  },
+  {
+   "w": "orden:",
+   "s": 176.258,
+   "e": 176.67
+  },
+  {
+   "w": "primero",
+   "s": 177.49,
+   "e": 177.857
+  },
+  {
+   "w": "la",
+   "s": 177.857,
+   "e": 178.015
+  },
+  {
+   "w": "batería,",
+   "s": 178.015,
+   "e": 178.55
+  },
+  {
+   "w": "para",
+   "s": 178.87,
+   "e": 179.177
+  },
+  {
+   "w": "que",
+   "s": 179.177,
+   "e": 179.362
+  },
+  {
+   "w": "el",
+   "s": 179.362,
+   "e": 179.546
+  },
+  {
+   "w": "inversor",
+   "s": 179.546,
+   "e": 179.977
+  },
+  {
+   "w": "tenga",
+   "s": 179.977,
+   "e": 180.284
+  },
+  {
+   "w": "una",
+   "s": 180.284,
+   "e": 180.592
+  },
+  {
+   "w": "referencia",
+   "s": 180.592,
+   "e": 181.145
+  },
+  {
+   "w": "estable,",
+   "s": 181.145,
+   "e": 181.649
+  },
+  {
+   "w": "y",
+   "s": 181.649,
+   "e": 181.834
+  },
+  {
+   "w": "después",
+   "s": 181.834,
+   "e": 182.141
+  },
+  {
+   "w": "los",
+   "s": 182.141,
+   "e": 182.326
+  },
+  {
+   "w": "paneles.",
+   "s": 182.326,
+   "e": 182.83
+  },
+  {
+   "w": "Y",
+   "s": 183.28,
+   "e": 183.452
+  },
+  {
+   "w": "entre",
+   "s": 183.452,
+   "e": 183.738
+  },
+  {
+   "w": "cada",
+   "s": 183.738,
+   "e": 184.024
+  },
+  {
+   "w": "parte",
+   "s": 184.024,
+   "e": 184.31
+  },
+  {
+   "w": "pones",
+   "s": 184.31,
+   "e": 184.596
+  },
+  {
+   "w": "su",
+   "s": 184.596,
+   "e": 184.767
+  },
+  {
+   "w": "breaker",
+   "s": 184.767,
+   "e": 185.168
+  },
+  {
+   "w": "o",
+   "s": 185.168,
+   "e": 185.339
+  },
+  {
+   "w": "su",
+   "s": 185.339,
+   "e": 185.511
+  },
+  {
+   "w": "fusible:",
+   "s": 185.511,
+   "e": 185.98
+  },
+  {
+   "w": "entre",
+   "s": 186.39,
+   "e": 186.652
+  },
+  {
+   "w": "los",
+   "s": 186.652,
+   "e": 186.809
+  },
+  {
+   "w": "paneles",
+   "s": 186.809,
+   "e": 187.176
+  },
+  {
+   "w": "y",
+   "s": 187.176,
+   "e": 187.333
+  },
+  {
+   "w": "el",
+   "s": 187.333,
+   "e": 187.49
+  },
+  {
+   "w": "inversor,",
+   "s": 187.49,
+   "e": 187.92
+  },
+  {
+   "w": "y",
+   "s": 188.32,
+   "e": 188.466
+  },
+  {
+   "w": "entre",
+   "s": 188.466,
+   "e": 188.708
+  },
+  {
+   "w": "la",
+   "s": 188.708,
+   "e": 188.854
+  },
+  {
+   "w": "batería",
+   "s": 188.854,
+   "e": 189.291
+  },
+  {
+   "w": "y",
+   "s": 189.291,
+   "e": 189.436
+  },
+  {
+   "w": "el",
+   "s": 189.436,
+   "e": 189.582
+  },
+  {
+   "w": "inversor.",
+   "s": 189.582,
+   "e": 189.98
+  },
+  {
+   "w": "Si",
+   "s": 190.82,
+   "e": 191.015
+  },
+  {
+   "w": "algo",
+   "s": 191.015,
+   "e": 191.341
+  },
+  {
+   "w": "falla,",
+   "s": 191.341,
+   "e": 191.745
+  },
+  {
+   "w": "se",
+   "s": 191.745,
+   "e": 191.94
+  },
+  {
+   "w": "corta",
+   "s": 191.94,
+   "e": 192.266
+  },
+  {
+   "w": "ahí,",
+   "s": 192.266,
+   "e": 192.67
+  },
+  {
+   "w": "y",
+   "s": 192.99,
+   "e": 193.15
+  },
+  {
+   "w": "no",
+   "s": 193.15,
+   "e": 193.31
+  },
+  {
+   "w": "en",
+   "s": 193.31,
+   "e": 193.47
+  },
+  {
+   "w": "tu",
+   "s": 193.47,
+   "e": 193.63
+  },
+  {
+   "w": "casa.",
+   "s": 193.63,
+   "e": 193.96
+  },
+  {
+   "w": "Pero",
+   "s": 194.58,
+   "e": 194.919
+  },
+  {
+   "w": "los",
+   "s": 194.919,
+   "e": 195.123
+  },
+  {
+   "w": "cables",
+   "s": 195.123,
+   "e": 195.462
+  },
+  {
+   "w": "que",
+   "s": 195.462,
+   "e": 195.665
+  },
+  {
+   "w": "usaste",
+   "s": 195.665,
+   "e": 196.14
+  },
+  {
+   "w": "son",
+   "s": 196.14,
+   "e": 196.344
+  },
+  {
+   "w": "finitos,",
+   "s": 196.344,
+   "e": 196.9
+  },
+  {
+   "w": "los",
+   "s": 197.25,
+   "e": 197.43
+  },
+  {
+   "w": "que",
+   "s": 197.43,
+   "e": 197.609
+  },
+  {
+   "w": "tenías",
+   "s": 197.609,
+   "e": 198.029
+  },
+  {
+   "w": "guardados.",
+   "s": 198.029,
+   "e": 198.52
+  },
+  {
+   "w": "Por",
+   "s": 199.27,
+   "e": 199.466
+  },
+  {
+   "w": "ahí",
+   "s": 199.466,
+   "e": 199.793
+  },
+  {
+   "w": "pasa",
+   "s": 199.793,
+   "e": 200.12
+  },
+  {
+   "w": "mucha",
+   "s": 200.12,
+   "e": 200.448
+  },
+  {
+   "w": "corriente,",
+   "s": 200.448,
+   "e": 200.984
+  },
+  {
+   "w": "el",
+   "s": 200.984,
+   "e": 201.18
+  },
+  {
+   "w": "cable",
+   "s": 201.18,
+   "e": 201.507
+  },
+  {
+   "w": "se",
+   "s": 201.507,
+   "e": 201.704
+  },
+  {
+   "w": "calienta,",
+   "s": 201.704,
+   "e": 202.24
+  },
+  {
+   "w": "y",
+   "s": 202.6,
+   "e": 202.775
+  },
+  {
+   "w": "un",
+   "s": 202.775,
+   "e": 202.949
+  },
+  {
+   "w": "cable",
+   "s": 202.949,
+   "e": 203.24
+  },
+  {
+   "w": "caliente",
+   "s": 203.24,
+   "e": 203.647
+  },
+  {
+   "w": "es",
+   "s": 203.647,
+   "e": 203.822
+  },
+  {
+   "w": "el",
+   "s": 203.822,
+   "e": 203.996
+  },
+  {
+   "w": "comienzo",
+   "s": 203.996,
+   "e": 204.404
+  },
+  {
+   "w": "de",
+   "s": 204.404,
+   "e": 204.578
+  },
+  {
+   "w": "un",
+   "s": 204.578,
+   "e": 204.753
+  },
+  {
+   "w": "incendio.",
+   "s": 204.753,
+   "e": 205.23
+  },
+  {
+   "w": "Entonces",
+   "s": 205.76,
+   "e": 206.198
+  },
+  {
+   "w": "usas",
+   "s": 206.198,
+   "e": 206.511
+  },
+  {
+   "w": "el",
+   "s": 206.511,
+   "e": 206.699
+  },
+  {
+   "w": "cable",
+   "s": 206.699,
+   "e": 207.012
+  },
+  {
+   "w": "del",
+   "s": 207.012,
+   "e": 207.199
+  },
+  {
+   "w": "grosor",
+   "s": 207.199,
+   "e": 207.512
+  },
+  {
+   "w": "correcto",
+   "s": 207.512,
+   "e": 207.95
+  },
+  {
+   "w": "para",
+   "s": 207.95,
+   "e": 208.263
+  },
+  {
+   "w": "la",
+   "s": 208.263,
+   "e": 208.451
+  },
+  {
+   "w": "corriente",
+   "s": 208.451,
+   "e": 208.889
+  },
+  {
+   "w": "que",
+   "s": 208.889,
+   "e": 209.077
+  },
+  {
+   "w": "va",
+   "s": 209.077,
+   "e": 209.264
+  },
+  {
+   "w": "a",
+   "s": 209.264,
+   "e": 209.452
+  },
+  {
+   "w": "pasar,",
+   "s": 209.452,
+   "e": 209.84
+  },
+  {
+   "w": "con",
+   "s": 210.22,
+   "e": 210.406
+  },
+  {
+   "w": "conectores",
+   "s": 210.406,
+   "e": 210.963
+  },
+  {
+   "w": "hechos",
+   "s": 210.963,
+   "e": 211.273
+  },
+  {
+   "w": "para",
+   "s": 211.273,
+   "e": 211.582
+  },
+  {
+   "w": "paneles,",
+   "s": 211.582,
+   "e": 212.09
+  },
+  {
+   "w": "bien",
+   "s": 212.5,
+   "e": 212.683
+  },
+  {
+   "w": "apretados",
+   "s": 212.683,
+   "e": 213.23
+  },
+  {
+   "w": "y",
+   "s": 213.23,
+   "e": 213.413
+  },
+  {
+   "w": "protegidos",
+   "s": 213.413,
+   "e": 213.96
+  },
+  {
+   "w": "del",
+   "s": 213.96,
+   "e": 214.143
+  },
+  {
+   "w": "agua.",
+   "s": 214.143,
+   "e": 214.52
+  },
+  {
+   "w": "Un",
+   "s": 215.31,
+   "e": 215.527
+  },
+  {
+   "w": "conector",
+   "s": 215.527,
+   "e": 216.033
+  },
+  {
+   "w": "flojo",
+   "s": 216.033,
+   "e": 216.395
+  },
+  {
+   "w": "o",
+   "s": 216.395,
+   "e": 216.612
+  },
+  {
+   "w": "mojado",
+   "s": 216.612,
+   "e": 217.118
+  },
+  {
+   "w": "también",
+   "s": 217.118,
+   "e": 217.48
+  },
+  {
+   "w": "da",
+   "s": 217.48,
+   "e": 217.697
+  },
+  {
+   "w": "problemas.",
+   "s": 217.697,
+   "e": 218.29
+  },
+  {
+   "w": "Pero",
+   "s": 219.07,
+   "e": 219.331
+  },
+  {
+   "w": "todavía",
+   "s": 219.331,
+   "e": 219.8
+  },
+  {
+   "w": "falta",
+   "s": 219.8,
+   "e": 220.061
+  },
+  {
+   "w": "algo",
+   "s": 220.061,
+   "e": 220.322
+  },
+  {
+   "w": "que",
+   "s": 220.322,
+   "e": 220.478
+  },
+  {
+   "w": "no",
+   "s": 220.478,
+   "e": 220.635
+  },
+  {
+   "w": "se",
+   "s": 220.635,
+   "e": 220.791
+  },
+  {
+   "w": "ve:",
+   "s": 220.791,
+   "e": 221.01
+  },
+  {
+   "w": "la",
+   "s": 221.59,
+   "e": 221.786
+  },
+  {
+   "w": "tierra.",
+   "s": 221.786,
+   "e": 222.19
+  },
+  {
+   "w": "Entonces",
+   "s": 223.07,
+   "e": 223.49
+  },
+  {
+   "w": "conectas",
+   "s": 223.49,
+   "e": 223.91
+  },
+  {
+   "w": "la",
+   "s": 223.91,
+   "e": 224.089
+  },
+  {
+   "w": "estructura",
+   "s": 224.089,
+   "e": 224.629
+  },
+  {
+   "w": "de",
+   "s": 224.629,
+   "e": 224.809
+  },
+  {
+   "w": "los",
+   "s": 224.809,
+   "e": 224.989
+  },
+  {
+   "w": "paneles",
+   "s": 224.989,
+   "e": 225.409
+  },
+  {
+   "w": "y",
+   "s": 225.409,
+   "e": 225.589
+  },
+  {
+   "w": "el",
+   "s": 225.589,
+   "e": 225.769
+  },
+  {
+   "w": "inversor",
+   "s": 225.769,
+   "e": 226.188
+  },
+  {
+   "w": "a",
+   "s": 226.188,
+   "e": 226.368
+  },
+  {
+   "w": "tierra,",
+   "s": 226.368,
+   "e": 226.74
+  },
+  {
+   "w": "para",
+   "s": 227.26,
+   "e": 227.539
+  },
+  {
+   "w": "que",
+   "s": 227.539,
+   "e": 227.706
+  },
+  {
+   "w": "si",
+   "s": 227.706,
+   "e": 227.873
+  },
+  {
+   "w": "hay",
+   "s": 227.873,
+   "e": 228.04
+  },
+  {
+   "w": "una",
+   "s": 228.04,
+   "e": 228.319
+  },
+  {
+   "w": "falla",
+   "s": 228.319,
+   "e": 228.597
+  },
+  {
+   "w": "o",
+   "s": 228.597,
+   "e": 228.764
+  },
+  {
+   "w": "una",
+   "s": 228.764,
+   "e": 229.043
+  },
+  {
+   "w": "descarga,",
+   "s": 229.043,
+   "e": 229.5
+  },
+  {
+   "w": "la",
+   "s": 229.92,
+   "e": 230.09
+  },
+  {
+   "w": "corriente",
+   "s": 230.09,
+   "e": 230.486
+  },
+  {
+   "w": "se",
+   "s": 230.486,
+   "e": 230.656
+  },
+  {
+   "w": "vaya",
+   "s": 230.656,
+   "e": 230.94
+  },
+  {
+   "w": "al",
+   "s": 230.94,
+   "e": 231.11
+  },
+  {
+   "w": "suelo",
+   "s": 231.11,
+   "e": 231.393
+  },
+  {
+   "w": "y",
+   "s": 231.393,
+   "e": 231.563
+  },
+  {
+   "w": "no",
+   "s": 231.563,
+   "e": 231.733
+  },
+  {
+   "w": "a",
+   "s": 231.733,
+   "e": 231.903
+  },
+  {
+   "w": "la",
+   "s": 231.903,
+   "e": 232.072
+  },
+  {
+   "w": "persona",
+   "s": 232.072,
+   "e": 232.469
+  },
+  {
+   "w": "que",
+   "s": 232.469,
+   "e": 232.639
+  },
+  {
+   "w": "lo",
+   "s": 232.639,
+   "e": 232.809
+  },
+  {
+   "w": "toque.",
+   "s": 232.809,
+   "e": 233.16
+  },
+  {
+   "w": "Y",
+   "s": 233.86,
+   "e": 234.033
+  },
+  {
+   "w": "si",
+   "s": 234.033,
+   "e": 234.206
+  },
+  {
+   "w": "hasta",
+   "s": 234.206,
+   "e": 234.495
+  },
+  {
+   "w": "aquí",
+   "s": 234.495,
+   "e": 234.898
+  },
+  {
+   "w": "esto",
+   "s": 234.898,
+   "e": 235.187
+  },
+  {
+   "w": "te",
+   "s": 235.187,
+   "e": 235.36
+  },
+  {
+   "w": "está",
+   "s": 235.36,
+   "e": 235.648
+  },
+  {
+   "w": "sirviendo,",
+   "s": 235.648,
+   "e": 236.122
+  },
+  {
+   "w": "suscríbete,",
+   "s": 236.122,
+   "e": 236.71
+  },
+  {
+   "w": "que",
+   "s": 237.08,
+   "e": 237.263
+  },
+  {
+   "w": "en",
+   "s": 237.263,
+   "e": 237.445
+  },
+  {
+   "w": "este",
+   "s": 237.445,
+   "e": 237.75
+  },
+  {
+   "w": "canal",
+   "s": 237.75,
+   "e": 238.054
+  },
+  {
+   "w": "te",
+   "s": 238.054,
+   "e": 238.237
+  },
+  {
+   "w": "explico",
+   "s": 238.237,
+   "e": 238.663
+  },
+  {
+   "w": "cómo",
+   "s": 238.663,
+   "e": 238.967
+  },
+  {
+   "w": "funcionan",
+   "s": 238.967,
+   "e": 239.394
+  },
+  {
+   "w": "las",
+   "s": 239.394,
+   "e": 239.576
+  },
+  {
+   "w": "cosas",
+   "s": 239.576,
+   "e": 239.881
+  },
+  {
+   "w": "de",
+   "s": 239.881,
+   "e": 240.063
+  },
+  {
+   "w": "tu",
+   "s": 240.063,
+   "e": 240.246
+  },
+  {
+   "w": "casa,",
+   "s": 240.246,
+   "e": 240.624
+  },
+  {
+   "w": "por",
+   "s": 240.624,
+   "e": 240.806
+  },
+  {
+   "w": "dentro,",
+   "s": 240.806,
+   "e": 241.184
+  },
+  {
+   "w": "sin",
+   "s": 241.184,
+   "e": 241.366
+  },
+  {
+   "w": "palabras",
+   "s": 241.366,
+   "e": 241.793
+  },
+  {
+   "w": "raras.",
+   "s": 241.793,
+   "e": 242.17
+  },
+  {
+   "w": "Ahora",
+   "s": 242.85,
+   "e": 243.243
+  },
+  {
+   "w": "viene",
+   "s": 243.243,
+   "e": 243.523
+  },
+  {
+   "w": "la",
+   "s": 243.523,
+   "e": 243.692
+  },
+  {
+   "w": "parte",
+   "s": 243.692,
+   "e": 243.972
+  },
+  {
+   "w": "que",
+   "s": 243.972,
+   "e": 244.14
+  },
+  {
+   "w": "casi",
+   "s": 244.14,
+   "e": 244.421
+  },
+  {
+   "w": "nadie",
+   "s": 244.421,
+   "e": 244.702
+  },
+  {
+   "w": "te",
+   "s": 244.702,
+   "e": 244.87
+  },
+  {
+   "w": "explica.",
+   "s": 244.87,
+   "e": 245.33
+  },
+  {
+   "w": "Pero",
+   "s": 246.22,
+   "e": 246.436
+  },
+  {
+   "w": "ahora,",
+   "s": 246.436,
+   "e": 246.79
+  },
+  {
+   "w": "a",
+   "s": 247.06,
+   "e": 247.213
+  },
+  {
+   "w": "las",
+   "s": 247.213,
+   "e": 247.366
+  },
+  {
+   "w": "tres",
+   "s": 247.366,
+   "e": 247.518
+  },
+  {
+   "w": "de",
+   "s": 247.518,
+   "e": 247.671
+  },
+  {
+   "w": "la",
+   "s": 247.671,
+   "e": 247.824
+  },
+  {
+   "w": "tarde,",
+   "s": 247.824,
+   "e": 248.14
+  },
+  {
+   "w": "la",
+   "s": 248.53,
+   "e": 248.709
+  },
+  {
+   "w": "sombra",
+   "s": 248.709,
+   "e": 249.007
+  },
+  {
+   "w": "de",
+   "s": 249.007,
+   "e": 249.187
+  },
+  {
+   "w": "un",
+   "s": 249.187,
+   "e": 249.366
+  },
+  {
+   "w": "árbol",
+   "s": 249.366,
+   "e": 249.664
+  },
+  {
+   "w": "tapa",
+   "s": 249.664,
+   "e": 249.962
+  },
+  {
+   "w": "un",
+   "s": 249.962,
+   "e": 250.142
+  },
+  {
+   "w": "solo",
+   "s": 250.142,
+   "e": 250.44
+  },
+  {
+   "w": "panel…",
+   "s": 250.44,
+   "e": 250.81
+  },
+  {
+   "w": "y",
+   "s": 251.4,
+   "e": 251.576
+  },
+  {
+   "w": "baja",
+   "s": 251.576,
+   "e": 251.868
+  },
+  {
+   "w": "la",
+   "s": 251.868,
+   "e": 252.044
+  },
+  {
+   "w": "producción",
+   "s": 252.044,
+   "e": 252.453
+  },
+  {
+   "w": "de",
+   "s": 252.453,
+   "e": 252.629
+  },
+  {
+   "w": "toda",
+   "s": 252.629,
+   "e": 252.922
+  },
+  {
+   "w": "la",
+   "s": 252.922,
+   "e": 253.097
+  },
+  {
+   "w": "fila.",
+   "s": 253.097,
+   "e": 253.46
+  },
+  {
+   "w": "Entonces",
+   "s": 254.38,
+   "e": 254.816
+  },
+  {
+   "w": "cuidas",
+   "s": 254.816,
+   "e": 255.127
+  },
+  {
+   "w": "que",
+   "s": 255.127,
+   "e": 255.314
+  },
+  {
+   "w": "no",
+   "s": 255.314,
+   "e": 255.501
+  },
+  {
+   "w": "les",
+   "s": 255.501,
+   "e": 255.687
+  },
+  {
+   "w": "dé",
+   "s": 255.687,
+   "e": 255.874
+  },
+  {
+   "w": "sombra,",
+   "s": 255.874,
+   "e": 256.26
+  },
+  {
+   "w": "y",
+   "s": 256.65,
+   "e": 256.829
+  },
+  {
+   "w": "no",
+   "s": 256.829,
+   "e": 257.008
+  },
+  {
+   "w": "mezclas",
+   "s": 257.008,
+   "e": 257.307
+  },
+  {
+   "w": "paneles",
+   "s": 257.307,
+   "e": 257.725
+  },
+  {
+   "w": "que",
+   "s": 257.725,
+   "e": 257.904
+  },
+  {
+   "w": "miran",
+   "s": 257.904,
+   "e": 258.202
+  },
+  {
+   "w": "hacia",
+   "s": 258.202,
+   "e": 258.501
+  },
+  {
+   "w": "lados",
+   "s": 258.501,
+   "e": 258.799
+  },
+  {
+   "w": "diferentes",
+   "s": 258.799,
+   "e": 259.337
+  },
+  {
+   "w": "en",
+   "s": 259.337,
+   "e": 259.516
+  },
+  {
+   "w": "la",
+   "s": 259.516,
+   "e": 259.695
+  },
+  {
+   "w": "misma",
+   "s": 259.695,
+   "e": 259.993
+  },
+  {
+   "w": "entrada",
+   "s": 259.993,
+   "e": 260.411
+  },
+  {
+   "w": "del",
+   "s": 260.411,
+   "e": 260.59
+  },
+  {
+   "w": "inversor.",
+   "s": 260.59,
+   "e": 261.08
+  },
+  {
+   "w": "Cada",
+   "s": 262.2,
+   "e": 262.532
+  },
+  {
+   "w": "orientación",
+   "s": 262.532,
+   "e": 263.13
+  },
+  {
+   "w": "va",
+   "s": 263.13,
+   "e": 263.329
+  },
+  {
+   "w": "por",
+   "s": 263.329,
+   "e": 263.529
+  },
+  {
+   "w": "su",
+   "s": 263.529,
+   "e": 263.728
+  },
+  {
+   "w": "lado.",
+   "s": 263.728,
+   "e": 264.14
+  },
+  {
+   "w": "Pero",
+   "s": 265.01,
+   "e": 265.316
+  },
+  {
+   "w": "los",
+   "s": 265.316,
+   "e": 265.499
+  },
+  {
+   "w": "pusiste",
+   "s": 265.499,
+   "e": 265.927
+  },
+  {
+   "w": "acostados,",
+   "s": 265.927,
+   "e": 266.55
+  },
+  {
+   "w": "planos,",
+   "s": 267.18,
+   "e": 267.74
+  },
+  {
+   "w": "mirando",
+   "s": 268.19,
+   "e": 268.612
+  },
+  {
+   "w": "hacia",
+   "s": 268.612,
+   "e": 268.914
+  },
+  {
+   "w": "donde",
+   "s": 268.914,
+   "e": 269.215
+  },
+  {
+   "w": "cayeron.",
+   "s": 269.215,
+   "e": 269.71
+  },
+  {
+   "w": "Y",
+   "s": 270.42,
+   "e": 270.594
+  },
+  {
+   "w": "producen",
+   "s": 270.594,
+   "e": 271.001
+  },
+  {
+   "w": "menos",
+   "s": 271.001,
+   "e": 271.291
+  },
+  {
+   "w": "de",
+   "s": 271.291,
+   "e": 271.465
+  },
+  {
+   "w": "lo",
+   "s": 271.465,
+   "e": 271.64
+  },
+  {
+   "w": "que",
+   "s": 271.64,
+   "e": 271.814
+  },
+  {
+   "w": "podrían.",
+   "s": 271.814,
+   "e": 272.29
+  },
+  {
+   "w": "Entonces",
+   "s": 273.05,
+   "e": 273.516
+  },
+  {
+   "w": "los",
+   "s": 273.516,
+   "e": 273.716
+  },
+  {
+   "w": "inclinas",
+   "s": 273.716,
+   "e": 274.183
+  },
+  {
+   "w": "y",
+   "s": 274.183,
+   "e": 274.382
+  },
+  {
+   "w": "los",
+   "s": 274.382,
+   "e": 274.582
+  },
+  {
+   "w": "orientas",
+   "s": 274.582,
+   "e": 275.049
+  },
+  {
+   "w": "hacia",
+   "s": 275.049,
+   "e": 275.382
+  },
+  {
+   "w": "donde",
+   "s": 275.382,
+   "e": 275.715
+  },
+  {
+   "w": "el",
+   "s": 275.715,
+   "e": 275.915
+  },
+  {
+   "w": "sol",
+   "s": 275.915,
+   "e": 276.115
+  },
+  {
+   "w": "pega",
+   "s": 276.115,
+   "e": 276.448
+  },
+  {
+   "w": "más",
+   "s": 276.448,
+   "e": 276.648
+  },
+  {
+   "w": "tiempo",
+   "s": 276.648,
+   "e": 276.981
+  },
+  {
+   "w": "durante",
+   "s": 276.981,
+   "e": 277.447
+  },
+  {
+   "w": "el",
+   "s": 277.447,
+   "e": 277.647
+  },
+  {
+   "w": "día.",
+   "s": 277.647,
+   "e": 278.06
+  },
+  {
+   "w": "Un",
+   "s": 278.87,
+   "e": 279.069
+  },
+  {
+   "w": "panel",
+   "s": 279.069,
+   "e": 279.4
+  },
+  {
+   "w": "bien",
+   "s": 279.4,
+   "e": 279.598
+  },
+  {
+   "w": "orientado",
+   "s": 279.598,
+   "e": 280.194
+  },
+  {
+   "w": "puede",
+   "s": 280.194,
+   "e": 280.525
+  },
+  {
+   "w": "producir",
+   "s": 280.525,
+   "e": 280.989
+  },
+  {
+   "w": "bastante",
+   "s": 280.989,
+   "e": 281.452
+  },
+  {
+   "w": "más",
+   "s": 281.452,
+   "e": 281.651
+  },
+  {
+   "w": "que",
+   "s": 281.651,
+   "e": 281.85
+  },
+  {
+   "w": "uno",
+   "s": 281.85,
+   "e": 282.181
+  },
+  {
+   "w": "mal",
+   "s": 282.181,
+   "e": 282.379
+  },
+  {
+   "w": "puesto,",
+   "s": 282.379,
+   "e": 282.79
+  },
+  {
+   "w": "con",
+   "s": 283.1,
+   "e": 283.292
+  },
+  {
+   "w": "el",
+   "s": 283.292,
+   "e": 283.484
+  },
+  {
+   "w": "mismo",
+   "s": 283.484,
+   "e": 283.803
+  },
+  {
+   "w": "precio.",
+   "s": 283.803,
+   "e": 284.2
+  },
+  {
+   "w": "Pero",
+   "s": 284.98,
+   "e": 285.285
+  },
+  {
+   "w": "todavía",
+   "s": 285.285,
+   "e": 285.833
+  },
+  {
+   "w": "falta",
+   "s": 285.833,
+   "e": 286.137
+  },
+  {
+   "w": "la",
+   "s": 286.137,
+   "e": 286.32
+  },
+  {
+   "w": "pregunta",
+   "s": 286.32,
+   "e": 286.746
+  },
+  {
+   "w": "más",
+   "s": 286.746,
+   "e": 286.929
+  },
+  {
+   "w": "importante:",
+   "s": 286.929,
+   "e": 287.55
+  },
+  {
+   "w": "¿cuántos",
+   "s": 288.39,
+   "e": 288.791
+  },
+  {
+   "w": "paneles",
+   "s": 288.791,
+   "e": 289.352
+  },
+  {
+   "w": "necesitas?",
+   "s": 289.352,
+   "e": 290.17
+  },
+  {
+   "w": "Entonces",
+   "s": 291.04,
+   "e": 291.526
+  },
+  {
+   "w": "sacas",
+   "s": 291.526,
+   "e": 291.874
+  },
+  {
+   "w": "tu",
+   "s": 291.874,
+   "e": 292.082
+  },
+  {
+   "w": "factura",
+   "s": 292.082,
+   "e": 292.569
+  },
+  {
+   "w": "de",
+   "s": 292.569,
+   "e": 292.777
+  },
+  {
+   "w": "luz",
+   "s": 292.777,
+   "e": 292.986
+  },
+  {
+   "w": "y",
+   "s": 292.986,
+   "e": 293.194
+  },
+  {
+   "w": "haces",
+   "s": 293.194,
+   "e": 293.542
+  },
+  {
+   "w": "esta",
+   "s": 293.542,
+   "e": 293.889
+  },
+  {
+   "w": "cuenta.",
+   "s": 293.889,
+   "e": 294.32
+  },
+  {
+   "w": "Lo",
+   "s": 295.15,
+   "e": 295.335
+  },
+  {
+   "w": "que",
+   "s": 295.335,
+   "e": 295.519
+  },
+  {
+   "w": "gastas",
+   "s": 295.519,
+   "e": 295.827
+  },
+  {
+   "w": "al",
+   "s": 295.827,
+   "e": 296.012
+  },
+  {
+   "w": "mes,",
+   "s": 296.012,
+   "e": 296.27
+  },
+  {
+   "w": "dividido",
+   "s": 296.85,
+   "e": 297.385
+  },
+  {
+   "w": "entre",
+   "s": 297.385,
+   "e": 297.682
+  },
+  {
+   "w": "las",
+   "s": 297.682,
+   "e": 297.861
+  },
+  {
+   "w": "horas",
+   "s": 297.861,
+   "e": 298.158
+  },
+  {
+   "w": "de",
+   "s": 298.158,
+   "e": 298.336
+  },
+  {
+   "w": "sol",
+   "s": 298.336,
+   "e": 298.515
+  },
+  {
+   "w": "fuerte",
+   "s": 298.515,
+   "e": 298.812
+  },
+  {
+   "w": "del",
+   "s": 298.812,
+   "e": 298.99
+  },
+  {
+   "w": "mes,",
+   "s": 298.99,
+   "e": 299.24
+  },
+  {
+   "w": "dividido",
+   "s": 299.82,
+   "e": 300.272
+  },
+  {
+   "w": "entre",
+   "s": 300.272,
+   "e": 300.524
+  },
+  {
+   "w": "la",
+   "s": 300.524,
+   "e": 300.675
+  },
+  {
+   "w": "potencia",
+   "s": 300.675,
+   "e": 301.027
+  },
+  {
+   "w": "de",
+   "s": 301.027,
+   "e": 301.177
+  },
+  {
+   "w": "un",
+   "s": 301.177,
+   "e": 301.328
+  },
+  {
+   "w": "panel.",
+   "s": 301.328,
+   "e": 301.64
+  },
+  {
+   "w": "Por",
+   "s": 302.6,
+   "e": 302.753
+  },
+  {
+   "w": "ejemplo:",
+   "s": 302.753,
+   "e": 303.17
+  },
+  {
+   "w": "si",
+   "s": 303.66,
+   "e": 303.875
+  },
+  {
+   "w": "gastas",
+   "s": 303.875,
+   "e": 304.235
+  },
+  {
+   "w": "trescientos",
+   "s": 304.235,
+   "e": 304.737
+  },
+  {
+   "w": "kilovatios",
+   "s": 304.737,
+   "e": 305.384
+  },
+  {
+   "w": "hora",
+   "s": 305.384,
+   "e": 305.743
+  },
+  {
+   "w": "al",
+   "s": 305.743,
+   "e": 305.958
+  },
+  {
+   "w": "mes,",
+   "s": 305.958,
+   "e": 306.26
+  },
+  {
+   "w": "y",
+   "s": 306.66,
+   "e": 306.846
+  },
+  {
+   "w": "tienes",
+   "s": 306.846,
+   "e": 307.156
+  },
+  {
+   "w": "unas",
+   "s": 307.156,
+   "e": 307.466
+  },
+  {
+   "w": "cinco",
+   "s": 307.466,
+   "e": 307.777
+  },
+  {
+   "w": "horas",
+   "s": 307.777,
+   "e": 308.087
+  },
+  {
+   "w": "de",
+   "s": 308.087,
+   "e": 308.273
+  },
+  {
+   "w": "sol",
+   "s": 308.273,
+   "e": 308.459
+  },
+  {
+   "w": "fuerte",
+   "s": 308.459,
+   "e": 308.769
+  },
+  {
+   "w": "al",
+   "s": 308.769,
+   "e": 308.955
+  },
+  {
+   "w": "día,",
+   "s": 308.955,
+   "e": 309.34
+  },
+  {
+   "w": "son",
+   "s": 309.92,
+   "e": 310.142
+  },
+  {
+   "w": "ciento",
+   "s": 310.142,
+   "e": 310.511
+  },
+  {
+   "w": "cincuenta",
+   "s": 310.511,
+   "e": 311.028
+  },
+  {
+   "w": "horas",
+   "s": 311.028,
+   "e": 311.398
+  },
+  {
+   "w": "al",
+   "s": 311.398,
+   "e": 311.62
+  },
+  {
+   "w": "mes.",
+   "s": 311.62,
+   "e": 311.93
+  },
+  {
+   "w": "Trescientos",
+   "s": 312.96,
+   "e": 313.507
+  },
+  {
+   "w": "entre",
+   "s": 313.507,
+   "e": 313.897
+  },
+  {
+   "w": "ciento",
+   "s": 313.897,
+   "e": 314.288
+  },
+  {
+   "w": "cincuenta",
+   "s": 314.288,
+   "e": 314.835
+  },
+  {
+   "w": "da",
+   "s": 314.835,
+   "e": 315.069
+  },
+  {
+   "w": "dos",
+   "s": 315.069,
+   "e": 315.303
+  },
+  {
+   "w": "kilovatios.",
+   "s": 315.303,
+   "e": 316.1
+  },
+  {
+   "w": "Con",
+   "s": 316.89,
+   "e": 317.072
+  },
+  {
+   "w": "paneles",
+   "s": 317.072,
+   "e": 317.496
+  },
+  {
+   "w": "de",
+   "s": 317.496,
+   "e": 317.678
+  },
+  {
+   "w": "cuatrocientos",
+   "s": 317.678,
+   "e": 318.224
+  },
+  {
+   "w": "vatios,",
+   "s": 318.224,
+   "e": 318.6
+  },
+  {
+   "w": "eso",
+   "s": 318.98,
+   "e": 319.343
+  },
+  {
+   "w": "son",
+   "s": 319.343,
+   "e": 319.561
+  },
+  {
+   "w": "cinco",
+   "s": 319.561,
+   "e": 319.924
+  },
+  {
+   "w": "paneles.",
+   "s": 319.924,
+   "e": 320.52
+  },
+  {
+   "w": "Y",
+   "s": 321.25,
+   "e": 321.408
+  },
+  {
+   "w": "siempre",
+   "s": 321.408,
+   "e": 321.67
+  },
+  {
+   "w": "le",
+   "s": 321.67,
+   "e": 321.828
+  },
+  {
+   "w": "dejas",
+   "s": 321.828,
+   "e": 322.091
+  },
+  {
+   "w": "un",
+   "s": 322.091,
+   "e": 322.249
+  },
+  {
+   "w": "poquito",
+   "s": 322.249,
+   "e": 322.616
+  },
+  {
+   "w": "de",
+   "s": 322.616,
+   "e": 322.774
+  },
+  {
+   "w": "margen,",
+   "s": 322.774,
+   "e": 323.1
+  },
+  {
+   "w": "porque",
+   "s": 323.57,
+   "e": 323.818
+  },
+  {
+   "w": "el",
+   "s": 323.818,
+   "e": 323.967
+  },
+  {
+   "w": "sistema",
+   "s": 323.967,
+   "e": 324.314
+  },
+  {
+   "w": "pierde",
+   "s": 324.314,
+   "e": 324.562
+  },
+  {
+   "w": "algo",
+   "s": 324.562,
+   "e": 324.81
+  },
+  {
+   "w": "de",
+   "s": 324.81,
+   "e": 324.959
+  },
+  {
+   "w": "energía",
+   "s": 324.959,
+   "e": 325.406
+  },
+  {
+   "w": "en",
+   "s": 325.406,
+   "e": 325.554
+  },
+  {
+   "w": "el",
+   "s": 325.554,
+   "e": 325.703
+  },
+  {
+   "w": "camino.",
+   "s": 325.703,
+   "e": 326.11
+  },
+  {
+   "w": "Y",
+   "s": 326.72,
+   "e": 326.923
+  },
+  {
+   "w": "cada",
+   "s": 326.923,
+   "e": 327.261
+  },
+  {
+   "w": "panel",
+   "s": 327.261,
+   "e": 327.598
+  },
+  {
+   "w": "ocupa",
+   "s": 327.598,
+   "e": 328.071
+  },
+  {
+   "w": "más",
+   "s": 328.071,
+   "e": 328.274
+  },
+  {
+   "w": "o",
+   "s": 328.274,
+   "e": 328.477
+  },
+  {
+   "w": "menos",
+   "s": 328.477,
+   "e": 328.815
+  },
+  {
+   "w": "dos",
+   "s": 328.815,
+   "e": 329.017
+  },
+  {
+   "w": "metros",
+   "s": 329.017,
+   "e": 329.355
+  },
+  {
+   "w": "cuadrados",
+   "s": 329.355,
+   "e": 329.828
+  },
+  {
+   "w": "de",
+   "s": 329.828,
+   "e": 330.031
+  },
+  {
+   "w": "techo.",
+   "s": 330.031,
+   "e": 330.45
+  },
+  {
+   "w": "Así",
+   "s": 331.01,
+   "e": 331.317
+  },
+  {
+   "w": "que",
+   "s": 331.317,
+   "e": 331.501
+  },
+  {
+   "w": "mides",
+   "s": 331.501,
+   "e": 331.808
+  },
+  {
+   "w": "tu",
+   "s": 331.808,
+   "e": 331.992
+  },
+  {
+   "w": "techo",
+   "s": 331.992,
+   "e": 332.299
+  },
+  {
+   "w": "antes",
+   "s": 332.299,
+   "e": 332.605
+  },
+  {
+   "w": "de",
+   "s": 332.605,
+   "e": 332.79
+  },
+  {
+   "w": "comprar.",
+   "s": 332.79,
+   "e": 333.17
+  },
+  {
+   "w": "Y",
+   "s": 333.71,
+   "e": 333.917
+  },
+  {
+   "w": "si",
+   "s": 333.917,
+   "e": 334.123
+  },
+  {
+   "w": "gastas",
+   "s": 334.123,
+   "e": 334.468
+  },
+  {
+   "w": "el",
+   "s": 334.468,
+   "e": 334.674
+  },
+  {
+   "w": "doble,",
+   "s": 334.674,
+   "e": 335.101
+  },
+  {
+   "w": "seiscientos",
+   "s": 335.101,
+   "e": 335.583
+  },
+  {
+   "w": "kilovatios",
+   "s": 335.583,
+   "e": 336.203
+  },
+  {
+   "w": "hora,",
+   "s": 336.203,
+   "e": 336.63
+  },
+  {
+   "w": "haces",
+   "s": 337.02,
+   "e": 337.34
+  },
+  {
+   "w": "la",
+   "s": 337.34,
+   "e": 337.532
+  },
+  {
+   "w": "misma",
+   "s": 337.532,
+   "e": 337.853
+  },
+  {
+   "w": "cuenta:",
+   "s": 337.853,
+   "e": 338.25
+  },
+  {
+   "w": "seiscientos",
+   "s": 338.94,
+   "e": 339.507
+  },
+  {
+   "w": "entre",
+   "s": 339.507,
+   "e": 339.913
+  },
+  {
+   "w": "ciento",
+   "s": 339.913,
+   "e": 340.318
+  },
+  {
+   "w": "cincuenta",
+   "s": 340.318,
+   "e": 340.885
+  },
+  {
+   "w": "da",
+   "s": 340.885,
+   "e": 341.128
+  },
+  {
+   "w": "cuatro",
+   "s": 341.128,
+   "e": 341.533
+  },
+  {
+   "w": "kilovatios,",
+   "s": 341.533,
+   "e": 342.36
+  },
+  {
+   "w": "y",
+   "s": 343.13,
+   "e": 343.348
+  },
+  {
+   "w": "con",
+   "s": 343.348,
+   "e": 343.566
+  },
+  {
+   "w": "paneles",
+   "s": 343.566,
+   "e": 344.074
+  },
+  {
+   "w": "de",
+   "s": 344.074,
+   "e": 344.292
+  },
+  {
+   "w": "cuatrocientos",
+   "s": 344.292,
+   "e": 344.946
+  },
+  {
+   "w": "vatios",
+   "s": 344.946,
+   "e": 345.309
+  },
+  {
+   "w": "son",
+   "s": 345.309,
+   "e": 345.527
+  },
+  {
+   "w": "diez",
+   "s": 345.527,
+   "e": 345.744
+  },
+  {
+   "w": "paneles.",
+   "s": 345.744,
+   "e": 346.34
+  },
+  {
+   "w": "Así",
+   "s": 346.99,
+   "e": 347.272
+  },
+  {
+   "w": "de",
+   "s": 347.272,
+   "e": 347.441
+  },
+  {
+   "w": "simple.",
+   "s": 347.441,
+   "e": 347.79
+  },
+  {
+   "w": "Por",
+   "s": 348.73,
+   "e": 348.881
+  },
+  {
+   "w": "eso",
+   "s": 348.881,
+   "e": 349.134
+  },
+  {
+   "w": "la",
+   "s": 349.134,
+   "e": 349.285
+  },
+  {
+   "w": "primera",
+   "s": 349.285,
+   "e": 349.638
+  },
+  {
+   "w": "persona",
+   "s": 349.638,
+   "e": 349.991
+  },
+  {
+   "w": "que",
+   "s": 349.991,
+   "e": 350.143
+  },
+  {
+   "w": "tienes",
+   "s": 350.143,
+   "e": 350.395
+  },
+  {
+   "w": "que",
+   "s": 350.395,
+   "e": 350.546
+  },
+  {
+   "w": "ver",
+   "s": 350.546,
+   "e": 350.698
+  },
+  {
+   "w": "no",
+   "s": 350.698,
+   "e": 350.849
+  },
+  {
+   "w": "es",
+   "s": 350.849,
+   "e": 351.0
+  },
+  {
+   "w": "el",
+   "s": 351.0,
+   "e": 351.152
+  },
+  {
+   "w": "vendedor",
+   "s": 351.152,
+   "e": 351.505
+  },
+  {
+   "w": "de",
+   "s": 351.505,
+   "e": 351.656
+  },
+  {
+   "w": "paneles…",
+   "s": 351.656,
+   "e": 352.07
+  },
+  {
+   "w": "es",
+   "s": 352.59,
+   "e": 352.753
+  },
+  {
+   "w": "tu",
+   "s": 352.753,
+   "e": 352.915
+  },
+  {
+   "w": "factura.",
+   "s": 352.915,
+   "e": 353.36
+  },
+  {
+   "w": "Pero",
+   "s": 353.89,
+   "e": 354.151
+  },
+  {
+   "w": "ahora",
+   "s": 354.151,
+   "e": 354.517
+  },
+  {
+   "w": "quieres",
+   "s": 354.517,
+   "e": 354.988
+  },
+  {
+   "w": "que",
+   "s": 354.988,
+   "e": 355.145
+  },
+  {
+   "w": "las",
+   "s": 355.145,
+   "e": 355.301
+  },
+  {
+   "w": "baterías",
+   "s": 355.301,
+   "e": 355.772
+  },
+  {
+   "w": "aguanten",
+   "s": 355.772,
+   "e": 356.138
+  },
+  {
+   "w": "toda",
+   "s": 356.138,
+   "e": 356.399
+  },
+  {
+   "w": "la",
+   "s": 356.399,
+   "e": 356.556
+  },
+  {
+   "w": "casa,",
+   "s": 356.556,
+   "e": 356.88
+  },
+  {
+   "w": "con",
+   "s": 357.52,
+   "e": 357.701
+  },
+  {
+   "w": "el",
+   "s": 357.701,
+   "e": 357.881
+  },
+  {
+   "w": "aire",
+   "s": 357.881,
+   "e": 358.183
+  },
+  {
+   "w": "acondicionado",
+   "s": 358.183,
+   "e": 358.966
+  },
+  {
+   "w": "y",
+   "s": 358.966,
+   "e": 359.147
+  },
+  {
+   "w": "todo.",
+   "s": 359.147,
+   "e": 359.52
+  },
+  {
+   "w": "Y",
+   "s": 360.19,
+   "e": 360.35
+  },
+  {
+   "w": "eso",
+   "s": 360.35,
+   "e": 360.618
+  },
+  {
+   "w": "cuesta",
+   "s": 360.618,
+   "e": 360.885
+  },
+  {
+   "w": "carísimo.",
+   "s": 360.885,
+   "e": 361.43
+  },
+  {
+   "w": "Entonces",
+   "s": 362.08,
+   "e": 362.468
+  },
+  {
+   "w": "decides",
+   "s": 362.468,
+   "e": 362.855
+  },
+  {
+   "w": "qué",
+   "s": 362.855,
+   "e": 363.021
+  },
+  {
+   "w": "es",
+   "s": 363.021,
+   "e": 363.188
+  },
+  {
+   "w": "lo",
+   "s": 363.188,
+   "e": 363.354
+  },
+  {
+   "w": "importante",
+   "s": 363.354,
+   "e": 363.852
+  },
+  {
+   "w": "cuando",
+   "s": 363.852,
+   "e": 364.129
+  },
+  {
+   "w": "se",
+   "s": 364.129,
+   "e": 364.295
+  },
+  {
+   "w": "va",
+   "s": 364.295,
+   "e": 364.461
+  },
+  {
+   "w": "la",
+   "s": 364.461,
+   "e": 364.627
+  },
+  {
+   "w": "luz:",
+   "s": 364.627,
+   "e": 364.86
+  },
+  {
+   "w": "la",
+   "s": 365.41,
+   "e": 365.581
+  },
+  {
+   "w": "nevera,",
+   "s": 365.581,
+   "e": 366.05
+  },
+  {
+   "w": "los",
+   "s": 366.34,
+   "e": 366.56
+  },
+  {
+   "w": "bombillos,",
+   "s": 366.56,
+   "e": 367.16
+  },
+  {
+   "w": "el",
+   "s": 367.52,
+   "e": 367.693
+  },
+  {
+   "w": "abanico,",
+   "s": 367.693,
+   "e": 368.28
+  },
+  {
+   "w": "el",
+   "s": 368.59,
+   "e": 368.788
+  },
+  {
+   "w": "internet.",
+   "s": 368.788,
+   "e": 369.33
+  },
+  {
+   "w": "Las",
+   "s": 370.06,
+   "e": 370.219
+  },
+  {
+   "w": "baterías",
+   "s": 370.219,
+   "e": 370.696
+  },
+  {
+   "w": "se",
+   "s": 370.696,
+   "e": 370.855
+  },
+  {
+   "w": "calculan",
+   "s": 370.855,
+   "e": 371.226
+  },
+  {
+   "w": "para",
+   "s": 371.226,
+   "e": 371.491
+  },
+  {
+   "w": "eso.",
+   "s": 371.491,
+   "e": 371.82
+  },
+  {
+   "w": "Mucha",
+   "s": 372.33,
+   "e": 372.587
+  },
+  {
+   "w": "gente",
+   "s": 372.587,
+   "e": 372.845
+  },
+  {
+   "w": "se",
+   "s": 372.845,
+   "e": 372.999
+  },
+  {
+   "w": "gasta",
+   "s": 372.999,
+   "e": 373.256
+  },
+  {
+   "w": "una",
+   "s": 373.256,
+   "e": 373.514
+  },
+  {
+   "w": "fortuna",
+   "s": 373.514,
+   "e": 373.874
+  },
+  {
+   "w": "en",
+   "s": 373.874,
+   "e": 374.029
+  },
+  {
+   "w": "baterías",
+   "s": 374.029,
+   "e": 374.492
+  },
+  {
+   "w": "para",
+   "s": 374.492,
+   "e": 374.749
+  },
+  {
+   "w": "toda",
+   "s": 374.749,
+   "e": 375.006
+  },
+  {
+   "w": "la",
+   "s": 375.006,
+   "e": 375.161
+  },
+  {
+   "w": "casa,",
+   "s": 375.161,
+   "e": 375.48
+  },
+  {
+   "w": "cuando",
+   "s": 376.12,
+   "e": 376.386
+  },
+  {
+   "w": "lo",
+   "s": 376.386,
+   "e": 376.545
+  },
+  {
+   "w": "que",
+   "s": 376.545,
+   "e": 376.705
+  },
+  {
+   "w": "necesitaba",
+   "s": 376.705,
+   "e": 377.289
+  },
+  {
+   "w": "era",
+   "s": 377.289,
+   "e": 377.555
+  },
+  {
+   "w": "lo",
+   "s": 377.555,
+   "e": 377.714
+  },
+  {
+   "w": "básico.",
+   "s": 377.714,
+   "e": 378.15
+  },
+  {
+   "w": "Haz",
+   "s": 379.0,
+   "e": 379.167
+  },
+  {
+   "w": "la",
+   "s": 379.167,
+   "e": 379.334
+  },
+  {
+   "w": "prueba:",
+   "s": 379.334,
+   "e": 379.68
+  },
+  {
+   "w": "suma",
+   "s": 380.21,
+   "e": 380.497
+  },
+  {
+   "w": "lo",
+   "s": 380.497,
+   "e": 380.669
+  },
+  {
+   "w": "que",
+   "s": 380.669,
+   "e": 380.841
+  },
+  {
+   "w": "gastan",
+   "s": 380.841,
+   "e": 381.128
+  },
+  {
+   "w": "la",
+   "s": 381.128,
+   "e": 381.3
+  },
+  {
+   "w": "nevera,",
+   "s": 381.3,
+   "e": 381.77
+  },
+  {
+   "w": "cuatro",
+   "s": 382.53,
+   "e": 382.882
+  },
+  {
+   "w": "bombillos,",
+   "s": 382.882,
+   "e": 383.46
+  },
+  {
+   "w": "un",
+   "s": 383.91,
+   "e": 384.1
+  },
+  {
+   "w": "abanico",
+   "s": 384.1,
+   "e": 384.67
+  },
+  {
+   "w": "y",
+   "s": 385.14,
+   "e": 385.298
+  },
+  {
+   "w": "el",
+   "s": 385.298,
+   "e": 385.456
+  },
+  {
+   "w": "módem",
+   "s": 385.456,
+   "e": 385.72
+  },
+  {
+   "w": "del",
+   "s": 385.72,
+   "e": 385.878
+  },
+  {
+   "w": "internet.",
+   "s": 385.878,
+   "e": 386.31
+  },
+  {
+   "w": "Vas",
+   "s": 387.46,
+   "e": 387.64
+  },
+  {
+   "w": "a",
+   "s": 387.64,
+   "e": 387.82
+  },
+  {
+   "w": "ver",
+   "s": 387.82,
+   "e": 388.0
+  },
+  {
+   "w": "que",
+   "s": 388.0,
+   "e": 388.18
+  },
+  {
+   "w": "es",
+   "s": 388.18,
+   "e": 388.359
+  },
+  {
+   "w": "muchísimo",
+   "s": 388.359,
+   "e": 388.899
+  },
+  {
+   "w": "menos",
+   "s": 388.899,
+   "e": 389.199
+  },
+  {
+   "w": "que",
+   "s": 389.199,
+   "e": 389.379
+  },
+  {
+   "w": "el",
+   "s": 389.379,
+   "e": 389.559
+  },
+  {
+   "w": "aire",
+   "s": 389.559,
+   "e": 389.859
+  },
+  {
+   "w": "acondicionado",
+   "s": 389.859,
+   "e": 390.638
+  },
+  {
+   "w": "solo.",
+   "s": 390.638,
+   "e": 391.01
+  },
+  {
+   "w": "Y",
+   "s": 391.73,
+   "e": 391.922
+  },
+  {
+   "w": "eso",
+   "s": 391.922,
+   "e": 392.241
+  },
+  {
+   "w": "cambia",
+   "s": 392.241,
+   "e": 392.561
+  },
+  {
+   "w": "completamente",
+   "s": 392.561,
+   "e": 393.264
+  },
+  {
+   "w": "el",
+   "s": 393.264,
+   "e": 393.456
+  },
+  {
+   "w": "tamaño,",
+   "s": 393.456,
+   "e": 393.98
+  },
+  {
+   "w": "y",
+   "s": 394.51,
+   "e": 394.692
+  },
+  {
+   "w": "el",
+   "s": 394.692,
+   "e": 394.874
+  },
+  {
+   "w": "precio,",
+   "s": 394.874,
+   "e": 395.25
+  },
+  {
+   "w": "de",
+   "s": 395.57,
+   "e": 395.727
+  },
+  {
+   "w": "las",
+   "s": 395.727,
+   "e": 395.885
+  },
+  {
+   "w": "baterías",
+   "s": 395.885,
+   "e": 396.357
+  },
+  {
+   "w": "que",
+   "s": 396.357,
+   "e": 396.515
+  },
+  {
+   "w": "necesitas.",
+   "s": 396.515,
+   "e": 397.05
+  },
+  {
+   "w": "Pero",
+   "s": 398.01,
+   "e": 398.301
+  },
+  {
+   "w": "viene",
+   "s": 398.301,
+   "e": 398.593
+  },
+  {
+   "w": "un",
+   "s": 398.593,
+   "e": 398.767
+  },
+  {
+   "w": "viento",
+   "s": 398.767,
+   "e": 399.059
+  },
+  {
+   "w": "fuerte…",
+   "s": 399.059,
+   "e": 399.42
+  },
+  {
+   "w": "y",
+   "s": 399.8,
+   "e": 399.98
+  },
+  {
+   "w": "los",
+   "s": 399.98,
+   "e": 400.159
+  },
+  {
+   "w": "paneles",
+   "s": 400.159,
+   "e": 400.579
+  },
+  {
+   "w": "se",
+   "s": 400.579,
+   "e": 400.759
+  },
+  {
+   "w": "mueven.",
+   "s": 400.759,
+   "e": 401.13
+  },
+  {
+   "w": "Si",
+   "s": 401.75,
+   "e": 401.946
+  },
+  {
+   "w": "los",
+   "s": 401.946,
+   "e": 402.142
+  },
+  {
+   "w": "anclajes",
+   "s": 402.142,
+   "e": 402.599
+  },
+  {
+   "w": "son",
+   "s": 402.599,
+   "e": 402.795
+  },
+  {
+   "w": "débiles,",
+   "s": 402.795,
+   "e": 403.33
+  },
+  {
+   "w": "se",
+   "s": 403.69,
+   "e": 403.881
+  },
+  {
+   "w": "pueden",
+   "s": 403.881,
+   "e": 404.199
+  },
+  {
+   "w": "arrancar.",
+   "s": 404.199,
+   "e": 404.72
+  },
+  {
+   "w": "Entonces",
+   "s": 405.56,
+   "e": 406.024
+  },
+  {
+   "w": "los",
+   "s": 406.024,
+   "e": 406.224
+  },
+  {
+   "w": "anclas",
+   "s": 406.224,
+   "e": 406.555
+  },
+  {
+   "w": "bien",
+   "s": 406.555,
+   "e": 406.754
+  },
+  {
+   "w": "a",
+   "s": 406.754,
+   "e": 406.953
+  },
+  {
+   "w": "la",
+   "s": 406.953,
+   "e": 407.152
+  },
+  {
+   "w": "estructura",
+   "s": 407.152,
+   "e": 407.75
+  },
+  {
+   "w": "del",
+   "s": 407.75,
+   "e": 407.949
+  },
+  {
+   "w": "techo,",
+   "s": 407.949,
+   "e": 408.36
+  },
+  {
+   "w": "con",
+   "s": 408.85,
+   "e": 409.064
+  },
+  {
+   "w": "soportes",
+   "s": 409.064,
+   "e": 409.563
+  },
+  {
+   "w": "hechos",
+   "s": 409.563,
+   "e": 409.919
+  },
+  {
+   "w": "para",
+   "s": 409.919,
+   "e": 410.276
+  },
+  {
+   "w": "paneles.",
+   "s": 410.276,
+   "e": 410.86
+  },
+  {
+   "w": "Y",
+   "s": 411.55,
+   "e": 411.724
+  },
+  {
+   "w": "que",
+   "s": 411.724,
+   "e": 411.899
+  },
+  {
+   "w": "alguien",
+   "s": 411.899,
+   "e": 412.422
+  },
+  {
+   "w": "revise",
+   "s": 412.422,
+   "e": 412.829
+  },
+  {
+   "w": "que",
+   "s": 412.829,
+   "e": 413.003
+  },
+  {
+   "w": "el",
+   "s": 413.003,
+   "e": 413.178
+  },
+  {
+   "w": "techo",
+   "s": 413.178,
+   "e": 413.468
+  },
+  {
+   "w": "aguanta",
+   "s": 413.468,
+   "e": 413.875
+  },
+  {
+   "w": "el",
+   "s": 413.875,
+   "e": 414.05
+  },
+  {
+   "w": "peso.",
+   "s": 414.05,
+   "e": 414.41
+  },
+  {
+   "w": "Pero",
+   "s": 415.03,
+   "e": 415.396
+  },
+  {
+   "w": "pasan",
+   "s": 415.396,
+   "e": 415.762
+  },
+  {
+   "w": "los",
+   "s": 415.762,
+   "e": 415.981
+  },
+  {
+   "w": "meses,",
+   "s": 415.981,
+   "e": 416.435
+  },
+  {
+   "w": "y",
+   "s": 416.435,
+   "e": 416.654
+  },
+  {
+   "w": "producen",
+   "s": 416.654,
+   "e": 417.166
+  },
+  {
+   "w": "menos.",
+   "s": 417.166,
+   "e": 417.62
+  },
+  {
+   "w": "Polvo,",
+   "s": 418.23,
+   "e": 418.85
+  },
+  {
+   "w": "hojas,",
+   "s": 419.3,
+   "e": 419.96
+  },
+  {
+   "w": "caca",
+   "s": 420.38,
+   "e": 420.726
+  },
+  {
+   "w": "de",
+   "s": 420.726,
+   "e": 420.933
+  },
+  {
+   "w": "pájaro…",
+   "s": 420.933,
+   "e": 421.5
+  },
+  {
+   "w": "Entonces",
+   "s": 422.19,
+   "e": 422.705
+  },
+  {
+   "w": "los",
+   "s": 422.705,
+   "e": 422.926
+  },
+  {
+   "w": "limpias",
+   "s": 422.926,
+   "e": 423.294
+  },
+  {
+   "w": "con",
+   "s": 423.294,
+   "e": 423.515
+  },
+  {
+   "w": "agua",
+   "s": 423.515,
+   "e": 423.884
+  },
+  {
+   "w": "y",
+   "s": 423.884,
+   "e": 424.104
+  },
+  {
+   "w": "un",
+   "s": 424.104,
+   "e": 424.325
+  },
+  {
+   "w": "paño",
+   "s": 424.325,
+   "e": 424.693
+  },
+  {
+   "w": "suave,",
+   "s": 424.693,
+   "e": 425.15
+  },
+  {
+   "w": "por",
+   "s": 425.8,
+   "e": 425.969
+  },
+  {
+   "w": "lo",
+   "s": 425.969,
+   "e": 426.138
+  },
+  {
+   "w": "menos",
+   "s": 426.138,
+   "e": 426.42
+  },
+  {
+   "w": "una",
+   "s": 426.42,
+   "e": 426.702
+  },
+  {
+   "w": "vez",
+   "s": 426.702,
+   "e": 426.871
+  },
+  {
+   "w": "al",
+   "s": 426.871,
+   "e": 427.04
+  },
+  {
+   "w": "año,",
+   "s": 427.04,
+   "e": 427.39
+  },
+  {
+   "w": "y",
+   "s": 428.15,
+   "e": 428.333
+  },
+  {
+   "w": "revisas",
+   "s": 428.333,
+   "e": 428.758
+  },
+  {
+   "w": "el",
+   "s": 428.758,
+   "e": 428.941
+  },
+  {
+   "w": "inversor,",
+   "s": 428.941,
+   "e": 429.44
+  },
+  {
+   "w": "los",
+   "s": 429.98,
+   "e": 430.183
+  },
+  {
+   "w": "cables",
+   "s": 430.183,
+   "e": 430.522
+  },
+  {
+   "w": "y",
+   "s": 430.522,
+   "e": 430.726
+  },
+  {
+   "w": "las",
+   "s": 430.726,
+   "e": 430.929
+  },
+  {
+   "w": "baterías",
+   "s": 430.929,
+   "e": 431.539
+  },
+  {
+   "w": "de",
+   "s": 431.539,
+   "e": 431.743
+  },
+  {
+   "w": "vez",
+   "s": 431.743,
+   "e": 431.946
+  },
+  {
+   "w": "en",
+   "s": 431.946,
+   "e": 432.15
+  },
+  {
+   "w": "cuando.",
+   "s": 432.15,
+   "e": 432.57
+  },
+  {
+   "w": "Y",
+   "s": 433.28,
+   "e": 433.456
+  },
+  {
+   "w": "si",
+   "s": 433.456,
+   "e": 433.632
+  },
+  {
+   "w": "tu",
+   "s": 433.632,
+   "e": 433.808
+  },
+  {
+   "w": "inversor",
+   "s": 433.808,
+   "e": 434.218
+  },
+  {
+   "w": "tiene",
+   "s": 434.218,
+   "e": 434.512
+  },
+  {
+   "w": "aplicación,",
+   "s": 434.512,
+   "e": 435.11
+  },
+  {
+   "w": "la",
+   "s": 435.37,
+   "e": 435.515
+  },
+  {
+   "w": "miras",
+   "s": 435.515,
+   "e": 435.756
+  },
+  {
+   "w": "en",
+   "s": 435.756,
+   "e": 435.9
+  },
+  {
+   "w": "el",
+   "s": 435.9,
+   "e": 436.045
+  },
+  {
+   "w": "celular.",
+   "s": 436.045,
+   "e": 436.44
+  },
+  {
+   "w": "Ahí",
+   "s": 437.25,
+   "e": 437.536
+  },
+  {
+   "w": "ves",
+   "s": 437.536,
+   "e": 437.708
+  },
+  {
+   "w": "cuánto",
+   "s": 437.708,
+   "e": 437.995
+  },
+  {
+   "w": "producen",
+   "s": 437.995,
+   "e": 438.396
+  },
+  {
+   "w": "tus",
+   "s": 438.396,
+   "e": 438.567
+  },
+  {
+   "w": "paneles",
+   "s": 438.567,
+   "e": 438.968
+  },
+  {
+   "w": "cada",
+   "s": 438.968,
+   "e": 439.255
+  },
+  {
+   "w": "día.",
+   "s": 439.255,
+   "e": 439.61
+  },
+  {
+   "w": "Si",
+   "s": 440.27,
+   "e": 440.461
+  },
+  {
+   "w": "un",
+   "s": 440.461,
+   "e": 440.652
+  },
+  {
+   "w": "día",
+   "s": 440.652,
+   "e": 440.971
+  },
+  {
+   "w": "producen",
+   "s": 440.971,
+   "e": 441.417
+  },
+  {
+   "w": "mucho",
+   "s": 441.417,
+   "e": 441.735
+  },
+  {
+   "w": "menos",
+   "s": 441.735,
+   "e": 442.054
+  },
+  {
+   "w": "sin",
+   "s": 442.054,
+   "e": 442.245
+  },
+  {
+   "w": "razón,",
+   "s": 442.245,
+   "e": 442.64
+  },
+  {
+   "w": "ya",
+   "s": 443.06,
+   "e": 443.245
+  },
+  {
+   "w": "sabes",
+   "s": 443.245,
+   "e": 443.554
+  },
+  {
+   "w": "que",
+   "s": 443.554,
+   "e": 443.739
+  },
+  {
+   "w": "algo",
+   "s": 443.739,
+   "e": 444.047
+  },
+  {
+   "w": "pasa:",
+   "s": 444.047,
+   "e": 444.43
+  },
+  {
+   "w": "sombra,",
+   "s": 444.97,
+   "e": 445.531
+  },
+  {
+   "w": "suciedad",
+   "s": 445.531,
+   "e": 446.165
+  },
+  {
+   "w": "o",
+   "s": 446.165,
+   "e": 446.436
+  },
+  {
+   "w": "una",
+   "s": 446.436,
+   "e": 446.889
+  },
+  {
+   "w": "falla.",
+   "s": 446.889,
+   "e": 447.45
+  },
+  {
+   "w": "Felicidades,",
+   "s": 448.16,
+   "e": 448.94
+  },
+  {
+   "w": "ya",
+   "s": 449.48,
+   "e": 449.662
+  },
+  {
+   "w": "sabes",
+   "s": 449.662,
+   "e": 449.966
+  },
+  {
+   "w": "armar",
+   "s": 449.966,
+   "e": 450.27
+  },
+  {
+   "w": "un",
+   "s": 450.27,
+   "e": 450.452
+  },
+  {
+   "w": "sistema",
+   "s": 450.452,
+   "e": 450.878
+  },
+  {
+   "w": "solar",
+   "s": 450.878,
+   "e": 451.182
+  },
+  {
+   "w": "completo:",
+   "s": 451.182,
+   "e": 451.68
+  },
+  {
+   "w": "paneles,",
+   "s": 452.58,
+   "e": 453.19
+  },
+  {
+   "w": "inversor",
+   "s": 453.56,
+   "e": 454.002
+  },
+  {
+   "w": "del",
+   "s": 454.002,
+   "e": 454.191
+  },
+  {
+   "w": "tamaño",
+   "s": 454.191,
+   "e": 454.633
+  },
+  {
+   "w": "correcto,",
+   "s": 454.633,
+   "e": 455.15
+  },
+  {
+   "w": "baterías",
+   "s": 455.66,
+   "e": 456.262
+  },
+  {
+   "w": "bien",
+   "s": 456.262,
+   "e": 456.463
+  },
+  {
+   "w": "configuradas,",
+   "s": 456.463,
+   "e": 457.28
+  },
+  {
+   "w": "protecciones,",
+   "s": 457.78,
+   "e": 458.52
+  },
+  {
+   "w": "sin",
+   "s": 458.91,
+   "e": 459.155
+  },
+  {
+   "w": "sombra,",
+   "s": 459.155,
+   "e": 459.66
+  },
+  {
+   "w": "bien",
+   "s": 459.98,
+   "e": 460.168
+  },
+  {
+   "w": "anclado…",
+   "s": 460.168,
+   "e": 460.68
+  },
+  {
+   "w": "y",
+   "s": 461.32,
+   "e": 461.508
+  },
+  {
+   "w": "sabes",
+   "s": 461.508,
+   "e": 461.821
+  },
+  {
+   "w": "cuántos",
+   "s": 461.821,
+   "e": 462.133
+  },
+  {
+   "w": "paneles",
+   "s": 462.133,
+   "e": 462.571
+  },
+  {
+   "w": "necesita",
+   "s": 462.571,
+   "e": 463.134
+  },
+  {
+   "w": "tu",
+   "s": 463.134,
+   "e": 463.322
+  },
+  {
+   "w": "casa.",
+   "s": 463.322,
+   "e": 463.71
+  },
+  {
+   "w": "Y",
+   "s": 464.34,
+   "e": 464.503
+  },
+  {
+   "w": "recuerda:",
+   "s": 464.503,
+   "e": 464.95
+  },
+  {
+   "w": "la",
+   "s": 465.52,
+   "e": 465.7
+  },
+  {
+   "w": "instalación",
+   "s": 465.7,
+   "e": 466.242
+  },
+  {
+   "w": "la",
+   "s": 466.242,
+   "e": 466.422
+  },
+  {
+   "w": "hace",
+   "s": 466.422,
+   "e": 466.723
+  },
+  {
+   "w": "un",
+   "s": 466.723,
+   "e": 466.903
+  },
+  {
+   "w": "electricista",
+   "s": 466.903,
+   "e": 467.565
+  },
+  {
+   "w": "o",
+   "s": 467.565,
+   "e": 467.746
+  },
+  {
+   "w": "un",
+   "s": 467.746,
+   "e": 467.926
+  },
+  {
+   "w": "técnico",
+   "s": 467.926,
+   "e": 468.347
+  },
+  {
+   "w": "solar.",
+   "s": 468.347,
+   "e": 468.72
+  },
+  {
+   "w": "Ahora",
+   "s": 469.75,
+   "e": 470.135
+  },
+  {
+   "w": "dime",
+   "s": 470.135,
+   "e": 470.41
+  },
+  {
+   "w": "en",
+   "s": 470.41,
+   "e": 470.574
+  },
+  {
+   "w": "los",
+   "s": 470.574,
+   "e": 470.739
+  },
+  {
+   "w": "comentarios:",
+   "s": 470.739,
+   "e": 471.3
+  },
+  {
+   "w": "¿cuánto",
+   "s": 472.07,
+   "e": 472.365
+  },
+  {
+   "w": "pagas",
+   "s": 472.365,
+   "e": 472.661
+  },
+  {
+   "w": "de",
+   "s": 472.661,
+   "e": 472.838
+  },
+  {
+   "w": "luz",
+   "s": 472.838,
+   "e": 473.015
+  },
+  {
+   "w": "al",
+   "s": 473.015,
+   "e": 473.192
+  },
+  {
+   "w": "mes?",
+   "s": 473.192,
+   "e": 473.44
+  },
+  {
+   "w": "Y",
+   "s": 474.07,
+   "e": 474.262
+  },
+  {
+   "w": "te",
+   "s": 474.262,
+   "e": 474.455
+  },
+  {
+   "w": "digo",
+   "s": 474.455,
+   "e": 474.775
+  },
+  {
+   "w": "más",
+   "s": 474.775,
+   "e": 474.968
+  },
+  {
+   "w": "o",
+   "s": 474.968,
+   "e": 475.16
+  },
+  {
+   "w": "menos",
+   "s": 475.16,
+   "e": 475.48
+  },
+  {
+   "w": "cuántos",
+   "s": 475.48,
+   "e": 475.801
+  },
+  {
+   "w": "paneles",
+   "s": 475.801,
+   "e": 476.25
+  },
+  {
+   "w": "necesitarías.",
+   "s": 476.25,
+   "e": 477.16
+  }
+ ]
+}

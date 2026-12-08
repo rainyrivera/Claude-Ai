@@ -1,0 +1,21 @@
+Si pones un panel solar en el techo, ya tienes luz gratis… ¿verdad?
+Pues no. Así como está, ese panel no te prende ni un bombillo. Y si lo conectas mal, puedes quemar el inversor… o la casa.
+Hoy vamos a armar un sistema solar completo, desde cero, y cada vez que creas que ya está listo… te voy a enseñar lo que le falta. Quédate hasta el final, porque al final vas a saber exactamente cuántos paneles necesita tu casa.
+Si pones un panel en el techo, ya tienes electricidad.
+Pero esa electricidad sale en corriente directa, y tu nevera, tu televisor y tus abanicos funcionan con corriente alterna. Si la conectas directo, no funciona nada.
+Entonces pones un inversor. El inversor agarra la corriente del panel y la convierte en la corriente que usa tu casa. Eso es lo que hace un inversor.
+¿Y cómo sale electricidad de un vidrio en el techo? Mira por dentro. El panel está hecho de muchas celdas de silicio. Cuando la luz del sol les pega, empuja los electrones dentro de la celda, y esos electrones se mueven por los cables. Ese movimiento es la corriente. Sin sol, no hay empujón… y no hay corriente.
+Pero compraste el inversor más barato que encontraste, y es más pequeño que lo que dan tus paneles. Se calienta, se sobrecarga y dura muy poco.
+Entonces escoges un inversor del tamaño correcto para la potencia de tus paneles, y para lo que vas a prender al mismo tiempo.
+Y lo pones en un lugar fresco, con aire alrededor, no encerrado en un cuarto caliente al lado de la estufa. El inversor trabaja duro todo el día, y si no respira, se calienta y se apaga para protegerse.
+Pero llegan las siete de la noche. Se va el sol… y se va tu luz. Justo cuando más la necesitas.
+Entonces le pones baterías. De día, lo que sobra del sol se guarda en las baterías, y de noche la casa sigue prendida.
+Y aquí ojo con el tipo de batería. Las de plomo, las de toda la vida, son más baratas, pero duran menos si las descargas mucho. Las de litio cuestan más, pero aguantan muchos más ciclos de carga y descarga. Lo barato, aquí, muchas veces sale caro.
+Pero las baterías no se cargan completas, o el sistema se apaga solo. ¿Por qué? Porque el inversor estaba configurado para otro tipo de batería.
+Entonces revisas que el inversor tenga el perfil correcto de tu batería. Si es de litio, se configura como litio. Si no, la batería sufre y dura menos.
+Pero ahora conectas todo de una vez, sin orden… y el inversor no arranca, o se bloquea con un error.
+Entonces conectas en orden: primero la batería, para que el inversor tenga una referencia estable, y después los paneles. Y entre cada parte pones su breaker o su fusible: entre los paneles y el inversor, y entre la batería y el inversor. Si algo falla, se corta ahí, y no en tu casa.
+Pero los cables que usaste son finitos, los que tenías guardados. Por ahí pasa mucha corriente, el cable se calienta, y un cable caliente es el comienzo de un incendio.
+Entonces usas el cable del grosor correcto para la corriente que va a pasar, con conectores hechos para paneles, bien apretados y protegidos del agua. Un conector flojo o mojado también da problemas.
+Pero todavía falta algo que no se ve: la tierra.
+Entonces conectas la estructura de los paneles y el inversor a tierra, para que si hay una falla o una descarga, la corriente se vaya al suelo y no a la persona que lo toque.
