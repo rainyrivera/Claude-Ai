@@ -77,7 +77,7 @@ function animWorld(t) {
   const windOn = inn(t, K.p2 + .8, K.e2) || inn(t, K.ing, K.felic - .3); for (let i = 0; i < 26; i++) { const ph = (t * 1.2 + i / 26) % 1; setP(WIND, i, -3 + ph * 7, .8 + (i % 6) * .45, -2.5 + Math.floor(i / 6) * 1.2, windOn, 1); } WIND.instanceMatrix.needsUpdate = true;
   // Rai
   const talk = Math.floor(t * 7) % 2; RAI.userData.setCara(inn(t, K.p1, K.p1 + 1.4) || inn(t, K.p2 + 1.4, K.p2 + 2.6) ? 'sorpresa' : talk ? 'explica' : 'feliz'); RAI.userData.parpadeo(t);
-  RAI.position.set(2.8, 0, 2.1); RAI.rotation.y = .1; RAI.visible = !inn(t, K.e3 - .3, K.p5 - .3);
+  RAI.position.set(2.8, 0, 2.1); RAI.rotation.y = .1; RAI.visible = !inn(t, K.e3 - .3, K.ing - .3);
   const cel = t > K.felic - .3; RAI.userData.setPose(cel ? { brazoD: 2.6 + Math.sin(t * 8) * .2, brazoI: -2.6 - Math.sin(t * 8) * .2 } : { brazoD: 1.3 + Math.sin(t * 2) * .15, brazoI: -.25, cabeza: Math.sin(t * 1.3) * .08 });
 }
 function overlay2d(t) {
